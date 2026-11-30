@@ -1,23 +1,23 @@
 {
-  "edition": 8,
-  "updated_at_utc": "2026-11-29T04:45:11Z",
-  "next_update_utc": "2026-11-30T00:00:00Z",
+  "edition": 9,
+  "updated_at_utc": "2026-11-30T05:20:12Z",
+  "next_update_utc": "2026-12-01T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 481,
+    "fetch_duration_ms": 450,
     "total_archived": 86,
     "corpus_count": 47,
     "new_entries": 0,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "krishnamurti-pathless-land",
-    "quote": "Truth is a pathless land, and you cannot approach it by any path whatsoever, by any religion, by any sect.",
+    "id": "krishnamurti-observer-observed",
+    "quote": "The observer is the observed.",
     "author": "J. Krishnamurti",
-    "work": "Dissolution of the Order of the Star (speech)",
-    "reference": "Ommen, 3 August 1929",
-    "branch": "Eastern Philosophy",
-    "inquiry_prompt": "Which method, teacher or system are you leaning on to spare yourself the work of looking directly?"
+    "work": "Recurring teaching (see Freedom from the Known, 1969)",
+    "reference": "attributed; verify against source edition",
+    "branch": "Consciousness",
+    "inquiry_prompt": "Watch an irritation arise today. Is there really a watcher standing apart from it, or is the watching part of the same movement?"
   },
   "entries": [
     {

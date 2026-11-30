@@ -7,9 +7,11 @@
     "etag": "\"c819ee19b346e82137596540e5e70781-gzip\"",
     "last_modified": "Sat, 28 Nov 2026 23:55:57 GMT"
   },
-  "https://aeon.co/feed.rss": {},
+  "https://aeon.co/feed.rss": {
+    "etag": "W/\"bef28a1bb95d883845bc2b96d1b451c0\""
+  },
   "https://psyche.co/feed": {},
   "https://dailynous.com/feed/": {
-    "etag": "\"cb817ca1fbd54b187a0d27ac2719b3ce-gzip\""
+    "etag": "\"fd4664ba134b11f48f36869d11a9d277-gzip\""
   }
 }
