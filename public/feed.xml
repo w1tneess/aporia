@@ -5,14 +5,78 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-11-30T05:20:12Z</updated>
+  <updated>2026-12-01T13:14:58Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:9</id>
-    <title>Edition 9: J. Krishnamurti</title>
+    <id>urn:aporia:edition:10</id>
+    <title>Edition 10: Osho</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-11-30T05:20:12Z</updated>
-    <summary type="text">“The observer is the observed.” — J. Krishnamurti, Recurring teaching (see Freedom from the Known, 1969) (attributed; verify against source edition). Question: Watch an irritation arise today. Is there really a watcher standing apart from it, or is the watching part of the same movement?</summary>
+    <updated>2026-12-01T13:14:58Z</updated>
+    <summary type="text">“Truth is not something outside to be discovered, it is something inside to be realized.” — Osho, Attributed discourse (attributed; verify against source edition). Question: What have you been searching for in other people's answers that only your own attention could confirm?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:fa7376f4c267</id>
+    <title>What was coding?</title>
+    <link href="https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">But coding was just one season of programming</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:6438a4468d66</id>
+    <title>How to appreciate the night sky</title>
+    <link href="https://psyche.co/guides/how-to-appreciate-the-night-sky"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Don’t overlook this ageless source of wonder: wherever you live, an astronomer’s tips can help you soak it all in</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:30792c55d978</id>
+    <title>Cricket, grasshopper and beetle jumps</title>
+    <link href="https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:bf0f066976c0</id>
+    <title>Striving blind and raw</title>
+    <link href="https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:b1e6f387fd48</id>
+    <title>Paper trail</title>
+    <link href="https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:9fcaa2705b29</id>
+    <title>Schizophrenia was never just a brain disease</title>
+    <link href="https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Psychiatry has long sought the roots of schizophrenia in biology.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:ad0c2605ac4a</id>
+    <title>“Simply a matter of not letting the student get away with anything, either stylistically or philosophically”</title>
+    <link href="https://dailynous.com/2026/11/30/simply-a-matter-of-not-letting-the-student-get-away-with-anything-either-stylistically-or-philosophically/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">Van Inwagen says: It was simply a matter of not letting the student get away with anything, either stylistically or philosophically. I draw attention to this quote in part because graduate advising is an underdiscussed topic. It’s good to know what the expectations are, as that’s usually a helpful step towards living up to them, or internalizing them.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:bab3c8e9c646</id>
+    <title>Albany Philosophy’s AI Policy</title>
+    <link href="https://dailynous.com/2026/11/30/albany-philosophys-ai-policy/"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">Magnus , professor of philosophy at the University of Albany (SUNY) shared his department’s policy for student AI use in theses and dissertations. (Examples include Grammarly as well as the grammar checking options in Microsoft Word and Google Docs. It is not explicitly prohibited for students to use AI systems in brainstorming ideas, thinking about topics, or exploring new areas.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:dddf5253229a</id>
@@ -29,69 +93,5 @@
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="Epistemology"/>
     <summary type="text">The name Carl Friedrich Stumpf (1848 - 1936) is historically associated with one of the most important philosophical trends in the early twentieth century, phenomenology.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:45a561205f83</id>
-    <title>Folk Psychology as Mental Simulation</title>
-    <link href="https://plato.stanford.edu/entries/folkpsych-simulation/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Folk psychology is the capacity to understand and interact with other agents.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:d76b4baea084</id>
-    <title>The energy of thought</title>
-    <link href="https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">We have an astonishing number of models of how the mind works.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:67fc388083da</id>
-    <title>Liminal</title>
-    <link href="https://psyche.co/videos/far-from-home-ukrainian-soldiers-relearn-to-inhabit-their-bodies"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Far from home, injured Ukrainians soldiers learn how to be in their bodies once again, and how to inhabit the world - Directed by Brennan Vance Watch on Psyche</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:2db4c07d1bbf</id>
-    <title>Fairuz in the morning and Umm Kulthum at night</title>
-    <link href="https://psyche.co/turning-points/my-grandparents-music-drove-me-mad-now-it-carries-me-home"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Back home in Palestine, my grandparents’ music drove me mad. Now I’m in the US, I’m the one singing along</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:ba9257b7c174</id>
-    <title>Kukla to Leibniz University Hannover</title>
-    <link href="https://dailynous.com/2026/11/27/kukla-to-leibniz-university-hannover/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">Their recent books include Sex Beyond ‘Yes!’: Pleasure and Agency for Everyone (2025) and City Living: How Urban Spaces and Urban Dwellers Make One Another (2021). At LUH, Kukla will be working on their ERC-funded project, TERRAINS: Territory, Agency, and Inhabiting Space , the details of which (including open positions) can be found here . In addition to their new position as Chair in Social Philosophy of Science and Language, at LUH Kukla is also a Humboldt Visiting Researcher as well as an affiliate of the SOCRATES Centre for Advanced Studies .</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:3299caae48fb</id>
-    <title>The SEP: from Two Files to the “Preëminent Reference Work of Philosophy”</title>
-    <link href="https://dailynous.com/2026/11/27/the-sep-from-two-files-to-the-preeminent-reference-work-of-philosophy/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">The Stanford Encyclopedia of Philosophy (SEP) gets its own profile in The New Yorker today. . The profile ‘s author, Sheon Han , writes about how he “laughed in disbelief” when, years ago as an undergraduate, he learned of the SEP. And while we’re on the subject, don’t forget about this browser plug-in for the SEP which improves the user experience in several ways.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:27c768bd643a</id>
-    <title>The Contents of Perception</title>
-    <link href="https://plato.stanford.edu/entries/perception-contents/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">In contemporary philosophy, the phrase 'the contents of perception' means, roughly, what is conveyed to the subject by her perceptual experience. There will be a way these things look to you when you see them: they will look to have a certain shape, color, texture, and arrangement relative to one another, among other things. Your visual experience conveys to you that the piano has these features.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:907551e77ce9</id>
-    <title>A Priorism in Moral Epistemology</title>
-    <link href="https://plato.stanford.edu/entries/moral-epistemology-a-priori/"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology.</summary>
   </entry>
 </feed>
