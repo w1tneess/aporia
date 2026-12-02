@@ -1,25 +1,149 @@
 {
-  "edition": 10,
-  "updated_at_utc": "2026-12-01T13:14:58Z",
-  "next_update_utc": "2026-12-02T00:00:00Z",
+  "edition": 11,
+  "updated_at_utc": "2026-12-02T19:21:25Z",
+  "next_update_utc": "2026-12-03T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 543,
-    "total_archived": 94,
+    "fetch_duration_ms": 600,
+    "total_archived": 101,
     "corpus_count": 47,
-    "new_entries": 8,
+    "new_entries": 7,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "osho-inside-realized",
-    "quote": "Truth is not something outside to be discovered, it is something inside to be realized.",
+    "id": "osho-courage-unknown",
+    "quote": "Courage is a love affair with the unknown.",
     "author": "Osho",
-    "work": "Attributed discourse",
+    "work": "Courage: The Joy of Living Dangerously",
     "reference": "attributed; verify against source edition",
-    "branch": "Eastern Philosophy",
-    "inquiry_prompt": "What have you been searching for in other people's answers that only your own attention could confirm?"
+    "branch": "Existentialism",
+    "inquiry_prompt": "Where are you choosing the familiar discomfort over an unfamiliar possibility, and what exactly are you protecting?"
   },
   "entries": [
+    {
+      "id": "20ee4f47df07",
+      "title": "Gold man",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
+      "published_at": "2026-12-02",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status"
+      ]
+    },
+    {
+      "id": "c94c9e270589",
+      "title": "The ‘tiny awesome things’ journal",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
+      "published_at": "2026-12-02",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche"
+      ]
+    },
+    {
+      "id": "634120cb312b",
+      "title": "In praise of online gossip",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress",
+      "published_at": "2026-12-02",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "Then a move abroad showed me how celebrity rumours and literary scandals can ease stress"
+      ]
+    },
+    {
+      "id": "2894a44c0ea9",
+      "title": "Misak Wins SSHRC Gold Medal",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/",
+      "published_at": "2026-12-02",
+      "read_time_min": 2,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Truth",
+        "Evidence"
+      ],
+      "takeaways": [
+        "She has revitalized pragmatism by arguing that truth remains the aim of human inquiry, even though inquiry is shaped by human experience and remains imperfect.",
+        "Her books, including Truth and the End of Inquiry and Verificationism , have reshaped debates about truth, evidence and meaning.",
+        "Her work extends far beyond philosophy, influencing research and practice in democratic theory, medicine, bioethics, economics and law through her innovative approach to truth and evidence."
+      ]
+    },
+    {
+      "id": "86770512a38e",
+      "title": "Pitt HPS’s AI Policy",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/",
+      "published_at": "2026-12-02",
+      "read_time_min": 6,
+      "branch": "Language",
+      "tags": [
+        "Language",
+        "Responsibility",
+        "Reference"
+      ],
+      "takeaways": [
+        "The policy has four parts: AI responsibility, AI transparency, AI intelligibility, and AI writing.",
+        "The HPS faculty’s interpretation of this code is that you will conform to it if you follow the AI responsibility and AI transparency requirements.",
+        "You need to find direct human-legible evidence (usually in the scholarly literature)."
+      ]
+    },
+    {
+      "id": "799b5d63b815",
+      "title": "Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/",
+      "published_at": "2026-12-01",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics"
+      ],
+      "takeaways": [
+        "Victor Li , a computer science student at the University of Illinois Urbana-Champaign, has created an impressive set of interactive visualizations and dynamic lists of philosophers and philosophical works cited in the Stanford Encyclopedia of Philosophy (SEP)."
+      ]
+    },
+    {
+      "id": "49fa4fda2218",
+      "title": "Philosophy Department Charity Fundraising Competition",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/01/philosophy-department-charity-fundraising-competition/",
+      "published_at": "2026-12-01",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Good",
+        "Mind"
+      ],
+      "takeaways": [
+        "He continues: Like every year in December, departments are invited to a friendly competition to see who hates mosquitos the most.",
+        "Sharing the fundraiser via social media, mailing lists, or other means is highly encouraged!",
+        "Long-lasting insecticidal bed nets cost around $2 and provide effective protection to the households that receive them."
+      ]
+    },
     {
       "id": "fa7376f4c267",
       "title": "What was coding?",
@@ -66,127 +190,6 @@
       ],
       "takeaways": [
         "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit"
-      ]
-    },
-    {
-      "id": "bf0f066976c0",
-      "title": "Striving blind and raw",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
-      "published_at": "2026-11-30",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist."
-      ]
-    },
-    {
-      "id": "b1e6f387fd48",
-      "title": "Paper trail",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short",
-      "published_at": "2026-11-30",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche"
-      ]
-    },
-    {
-      "id": "9fcaa2705b29",
-      "title": "Schizophrenia was never just a brain disease",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease",
-      "published_at": "2026-11-30",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "Psychiatry has long sought the roots of schizophrenia in biology."
-      ]
-    },
-    {
-      "id": "ad0c2605ac4a",
-      "title": "“Simply a matter of not letting the student get away with anything, either stylistically or philosophically”",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/11/30/simply-a-matter-of-not-letting-the-student-get-away-with-anything-either-stylistically-or-philosophically/",
-      "published_at": "2026-11-30",
-      "read_time_min": 3,
-      "branch": "Language",
-      "tags": [
-        "Language",
-        "Good",
-        "Word"
-      ],
-      "takeaways": [
-        "Van Inwagen says: It was simply a matter of not letting the student get away with anything, either stylistically or philosophically.",
-        "I draw attention to this quote in part because graduate advising is an underdiscussed topic.",
-        "It’s good to know what the expectations are, as that’s usually a helpful step towards living up to them, or internalizing them."
-      ]
-    },
-    {
-      "id": "bab3c8e9c646",
-      "title": "Albany Philosophy’s AI Policy",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/11/30/albany-philosophys-ai-policy/",
-      "published_at": "2026-11-30",
-      "read_time_min": 3,
-      "branch": "Language",
-      "tags": [
-        "Language",
-        "Reference",
-        "Word"
-      ],
-      "takeaways": [
-        "Magnus , professor of philosophy at the University of Albany (SUNY) shared his department’s policy for student AI use in theses and dissertations.",
-        "(Examples include Grammarly as well as the grammar checking options in Microsoft Word and Google Docs.",
-        "It is not explicitly prohibited for students to use AI systems in brainstorming ideas, thinking about topics, or exploring new areas."
-      ]
-    },
-    {
-      "id": "dddf5253229a",
-      "title": "Alfred Schutz",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/schutz/",
-      "published_at": "2026-11-28",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology"
-      ],
-      "takeaways": [
-        "Alfred Schutz (b. 1899, d. 1959), more than any other phenomenologist, attempted to relate the thought of Edmund Husserl to the social world and the social sciences.",
-        "His 1932 Der Sinnhafte Aufbau der sozialen Welt supplied philosophical foundations for Max Weber's sociology and the social sciences."
-      ]
-    },
-    {
-      "id": "0a10f07381dc",
-      "title": "Carl Stumpf",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/stumpf/",
-      "published_at": "2026-11-28",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology"
-      ],
-      "takeaways": [
-        "The name Carl Friedrich Stumpf (1848 - 1936) is historically associated with one of the most important philosophical trends in the early twentieth century, phenomenology."
       ]
     }
   ]

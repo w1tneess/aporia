@@ -5,14 +5,70 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-01T13:14:58Z</updated>
+  <updated>2026-12-02T19:21:25Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:10</id>
-    <title>Edition 10: Osho</title>
+    <id>urn:aporia:edition:11</id>
+    <title>Edition 11: Osho</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-01T13:14:58Z</updated>
-    <summary type="text">“Truth is not something outside to be discovered, it is something inside to be realized.” — Osho, Attributed discourse (attributed; verify against source edition). Question: What have you been searching for in other people's answers that only your own attention could confirm?</summary>
+    <updated>2026-12-02T19:21:25Z</updated>
+    <summary type="text">“Courage is a love affair with the unknown.” — Osho, Courage: The Joy of Living Dangerously (attributed; verify against source edition). Question: Where are you choosing the familiar discomfort over an unfamiliar possibility, and what exactly are you protecting?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:20ee4f47df07</id>
+    <title>Gold man</title>
+    <link href="https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:c94c9e270589</id>
+    <title>The ‘tiny awesome things’ journal</title>
+    <link href="https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:634120cb312b</id>
+    <title>In praise of online gossip</title>
+    <link href="https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Then a move abroad showed me how celebrity rumours and literary scandals can ease stress</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2894a44c0ea9</id>
+    <title>Misak Wins SSHRC Gold Medal</title>
+    <link href="https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">She has revitalized pragmatism by arguing that truth remains the aim of human inquiry, even though inquiry is shaped by human experience and remains imperfect. Her books, including Truth and the End of Inquiry and Verificationism , have reshaped debates about truth, evidence and meaning. Her work extends far beyond philosophy, influencing research and practice in democratic theory, medicine, bioethics, economics and law through her innovative approach to truth and evidence.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:86770512a38e</id>
+    <title>Pitt HPS’s AI Policy</title>
+    <link href="https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">The policy has four parts: AI responsibility, AI transparency, AI intelligibility, and AI writing. The HPS faculty’s interpretation of this code is that you will conform to it if you follow the AI responsibility and AI transparency requirements. You need to find direct human-legible evidence (usually in the scholarly literature).</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:799b5d63b815</id>
+    <title>Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP</title>
+    <link href="https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Victor Li , a computer science student at the University of Illinois Urbana-Champaign, has created an impressive set of interactive visualizations and dynamic lists of philosophers and philosophical works cited in the Stanford Encyclopedia of Philosophy (SEP).</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:49fa4fda2218</id>
+    <title>Philosophy Department Charity Fundraising Competition</title>
+    <link href="https://dailynous.com/2026/12/01/philosophy-department-charity-fundraising-competition/"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">He continues: Like every year in December, departments are invited to a friendly competition to see who hates mosquitos the most. Sharing the fundraiser via social media, mailing lists, or other means is highly encouraged! Long-lasting insecticidal bed nets cost around $2 and provide effective protection to the households that receive them.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:fa7376f4c267</id>
@@ -37,61 +93,5 @@
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="Existentialism"/>
     <summary type="text">Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:bf0f066976c0</id>
-    <title>Striving blind and raw</title>
-    <link href="https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:b1e6f387fd48</id>
-    <title>Paper trail</title>
-    <link href="https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:9fcaa2705b29</id>
-    <title>Schizophrenia was never just a brain disease</title>
-    <link href="https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Psychiatry has long sought the roots of schizophrenia in biology.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:ad0c2605ac4a</id>
-    <title>“Simply a matter of not letting the student get away with anything, either stylistically or philosophically”</title>
-    <link href="https://dailynous.com/2026/11/30/simply-a-matter-of-not-letting-the-student-get-away-with-anything-either-stylistically-or-philosophically/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">Van Inwagen says: It was simply a matter of not letting the student get away with anything, either stylistically or philosophically. I draw attention to this quote in part because graduate advising is an underdiscussed topic. It’s good to know what the expectations are, as that’s usually a helpful step towards living up to them, or internalizing them.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:bab3c8e9c646</id>
-    <title>Albany Philosophy’s AI Policy</title>
-    <link href="https://dailynous.com/2026/11/30/albany-philosophys-ai-policy/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">Magnus , professor of philosophy at the University of Albany (SUNY) shared his department’s policy for student AI use in theses and dissertations. (Examples include Grammarly as well as the grammar checking options in Microsoft Word and Google Docs. It is not explicitly prohibited for students to use AI systems in brainstorming ideas, thinking about topics, or exploring new areas.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:dddf5253229a</id>
-    <title>Alfred Schutz</title>
-    <link href="https://plato.stanford.edu/entries/schutz/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">Alfred Schutz (b. 1899, d. 1959), more than any other phenomenologist, attempted to relate the thought of Edmund Husserl to the social world and the social sciences. His 1932 Der Sinnhafte Aufbau der sozialen Welt supplied philosophical foundations for Max Weber's sociology and the social sciences.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:0a10f07381dc</id>
-    <title>Carl Stumpf</title>
-    <link href="https://plato.stanford.edu/entries/stumpf/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">The name Carl Friedrich Stumpf (1848 - 1936) is historically associated with one of the most important philosophical trends in the early twentieth century, phenomenology.</summary>
   </entry>
 </feed>
