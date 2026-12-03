@@ -6,3 +6,6 @@ __pycache__/
 *.pyc
 .env*
 tsconfig.tsbuildinfo
+
+.vercel
+.env*
