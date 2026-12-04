@@ -1,25 +1,78 @@
 {
-  "edition": 12,
-  "updated_at_utc": "2026-12-03T22:57:49Z",
-  "next_update_utc": "2026-12-04T00:00:00Z",
+  "edition": 13,
+  "updated_at_utc": "2026-12-04T12:11:30Z",
+  "next_update_utc": "2026-12-05T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 553,
-    "total_archived": 105,
+    "fetch_duration_ms": 466,
+    "total_archived": 109,
     "corpus_count": 47,
     "new_entries": 4,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "nagarjuna-mmk-24.18",
-    "quote": "Whatever arises dependently, that we call emptiness; it is itself a dependent designation, and it is the middle way.",
+    "id": "nagarjuna-mmk-13.8",
+    "quote": "The victorious ones taught emptiness as the letting go of all views; those who make emptiness itself a view are beyond cure.",
     "author": "Nāgārjuna",
     "work": "Mūlamadhyamakakārikā",
-    "reference": "24.18 (c. 2nd century CE, paraphrase)",
-    "branch": "Eastern Philosophy",
-    "inquiry_prompt": "Trace one thing you call 'mine' back through its conditions. At what point does the sense of an independent owner dissolve?"
+    "reference": "13.8 (c. 2nd century CE, paraphrase)",
+    "branch": "Epistemology",
+    "inquiry_prompt": "Which of your 'non-attachments' have quietly become a position you defend?"
   },
   "entries": [
+    {
+      "id": "069047966b19",
+      "title": "Philosophy of Sport",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/sport/",
+      "published_at": "2026-12-04",
+      "read_time_min": 6,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics"
+      ],
+      "takeaways": [
+        "Indeed, the philosophy of sport as an academic sub-field dates back only to the 1970s.",
+        "Yet, in this half-century, it has grown into a vibrant area of philosophical research that promises both to deepen our understanding of sport and to inform sports practice.",
+        "Controversies at the elite and professional level have highlighted the ethical dimensions of sport."
+      ]
+    },
+    {
+      "id": "1d96f024d5cd",
+      "title": "When I vanished",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "published_at": "2026-12-04",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Awareness",
+        "Self"
+      ],
+      "takeaways": [
+        "Years later, a philosopher helped me understand what I had glimpsed"
+      ]
+    },
+    {
+      "id": "a0ebb25d35fa",
+      "title": "How the ‘surreal’ was drained of its radical potential",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+      "published_at": "2026-12-04",
+      "read_time_min": 2,
+      "branch": "Language",
+      "tags": [
+        "Language",
+        "Word"
+      ],
+      "takeaways": [
+        "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to"
+      ]
+    },
     {
       "id": "55a93645bb79",
       "title": "Taxation",
@@ -35,6 +88,22 @@
       ],
       "takeaways": [
         "Taxes transfer resources from private parties to public actors."
+      ]
+    },
+    {
+      "id": "e5e663ac718d",
+      "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
+      "published_at": "2026-12-03",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics"
+      ],
+      "takeaways": [
+        "Further details about the program and about AIDE Summer 2027 can be found here ."
       ]
     },
     {
@@ -115,78 +184,6 @@
       ],
       "takeaways": [
         "A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche"
-      ]
-    },
-    {
-      "id": "634120cb312b",
-      "title": "In praise of online gossip",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress",
-      "published_at": "2026-12-02",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "Then a move abroad showed me how celebrity rumours and literary scandals can ease stress"
-      ]
-    },
-    {
-      "id": "2894a44c0ea9",
-      "title": "Misak Wins SSHRC Gold Medal",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/",
-      "published_at": "2026-12-02",
-      "read_time_min": 2,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Truth",
-        "Evidence"
-      ],
-      "takeaways": [
-        "She has revitalized pragmatism by arguing that truth remains the aim of human inquiry, even though inquiry is shaped by human experience and remains imperfect.",
-        "Her books, including Truth and the End of Inquiry and Verificationism , have reshaped debates about truth, evidence and meaning.",
-        "Her work extends far beyond philosophy, influencing research and practice in democratic theory, medicine, bioethics, economics and law through her innovative approach to truth and evidence."
-      ]
-    },
-    {
-      "id": "86770512a38e",
-      "title": "Pitt HPS’s AI Policy",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/",
-      "published_at": "2026-12-02",
-      "read_time_min": 6,
-      "branch": "Language",
-      "tags": [
-        "Language",
-        "Responsibility",
-        "Reference"
-      ],
-      "takeaways": [
-        "The policy has four parts: AI responsibility, AI transparency, AI intelligibility, and AI writing.",
-        "The HPS faculty’s interpretation of this code is that you will conform to it if you follow the AI responsibility and AI transparency requirements.",
-        "You need to find direct human-legible evidence (usually in the scholarly literature)."
-      ]
-    },
-    {
-      "id": "799b5d63b815",
-      "title": "Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/",
-      "published_at": "2026-12-01",
-      "read_time_min": 2,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics"
-      ],
-      "takeaways": [
-        "Victor Li , a computer science student at the University of Illinois Urbana-Champaign, has created an impressive set of interactive visualizations and dynamic lists of philosophers and philosophical works cited in the Stanford Encyclopedia of Philosophy (SEP)."
       ]
     }
   ]

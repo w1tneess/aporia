@@ -5,14 +5,38 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-03T22:57:49Z</updated>
+  <updated>2026-12-04T12:11:30Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:12</id>
-    <title>Edition 12: Nāgārjuna</title>
+    <id>urn:aporia:edition:13</id>
+    <title>Edition 13: Nāgārjuna</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-03T22:57:49Z</updated>
-    <summary type="text">“Whatever arises dependently, that we call emptiness; it is itself a dependent designation, and it is the middle way.” — Nāgārjuna, Mūlamadhyamakakārikā (24.18 (c. 2nd century CE, paraphrase)). Question: Trace one thing you call 'mine' back through its conditions. At what point does the sense of an independent owner dissolve?</summary>
+    <updated>2026-12-04T12:11:30Z</updated>
+    <summary type="text">“The victorious ones taught emptiness as the letting go of all views; those who make emptiness itself a view are beyond cure.” — Nāgārjuna, Mūlamadhyamakakārikā (13.8 (c. 2nd century CE, paraphrase)). Question: Which of your 'non-attachments' have quietly become a position you defend?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:069047966b19</id>
+    <title>Philosophy of Sport</title>
+    <link href="https://plato.stanford.edu/entries/sport/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Indeed, the philosophy of sport as an academic sub-field dates back only to the 1970s. Yet, in this half-century, it has grown into a vibrant area of philosophical research that promises both to deepen our understanding of sport and to inform sports practice. Controversies at the elite and professional level have highlighted the ethical dimensions of sport.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:1d96f024d5cd</id>
+    <title>When I vanished</title>
+    <link href="https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Years later, a philosopher helped me understand what I had glimpsed</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:a0ebb25d35fa</id>
+    <title>How the ‘surreal’ was drained of its radical potential</title>
+    <link href="https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:55a93645bb79</id>
@@ -21,6 +45,14 @@
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="Ethics"/>
     <summary type="text">Taxes transfer resources from private parties to public actors.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:e5e663ac718d</id>
+    <title>Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program</title>
+    <link href="https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Further details about the program and about AIDE Summer 2027 can be found here .</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:65ce59241f55</id>
@@ -61,37 +93,5 @@
     <updated>2026-12-02T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:634120cb312b</id>
-    <title>In praise of online gossip</title>
-    <link href="https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress"/>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Then a move abroad showed me how celebrity rumours and literary scandals can ease stress</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:2894a44c0ea9</id>
-    <title>Misak Wins SSHRC Gold Medal</title>
-    <link href="https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/"/>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">She has revitalized pragmatism by arguing that truth remains the aim of human inquiry, even though inquiry is shaped by human experience and remains imperfect. Her books, including Truth and the End of Inquiry and Verificationism , have reshaped debates about truth, evidence and meaning. Her work extends far beyond philosophy, influencing research and practice in democratic theory, medicine, bioethics, economics and law through her innovative approach to truth and evidence.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:86770512a38e</id>
-    <title>Pitt HPS’s AI Policy</title>
-    <link href="https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/"/>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">The policy has four parts: AI responsibility, AI transparency, AI intelligibility, and AI writing. The HPS faculty’s interpretation of this code is that you will conform to it if you follow the AI responsibility and AI transparency requirements. You need to find direct human-legible evidence (usually in the scholarly literature).</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:799b5d63b815</id>
-    <title>Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP</title>
-    <link href="https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Victor Li , a computer science student at the University of Illinois Urbana-Champaign, has created an impressive set of interactive visualizations and dynamic lists of philosophers and philosophical works cited in the Stanford Encyclopedia of Philosophy (SEP).</summary>
   </entry>
 </feed>
