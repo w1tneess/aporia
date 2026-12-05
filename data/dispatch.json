@@ -1,25 +1,83 @@
 {
-  "edition": 13,
-  "updated_at_utc": "2026-12-04T12:11:30Z",
-  "next_update_utc": "2026-12-05T00:00:00Z",
+  "edition": 14,
+  "updated_at_utc": "2026-12-05T05:22:25Z",
+  "next_update_utc": "2026-12-06T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 466,
-    "total_archived": 109,
+    "fetch_duration_ms": 521,
+    "total_archived": 112,
     "corpus_count": 47,
-    "new_entries": 4,
+    "new_entries": 3,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "nagarjuna-mmk-13.8",
-    "quote": "The victorious ones taught emptiness as the letting go of all views; those who make emptiness itself a view are beyond cure.",
-    "author": "Nāgārjuna",
-    "work": "Mūlamadhyamakakārikā",
-    "reference": "13.8 (c. 2nd century CE, paraphrase)",
-    "branch": "Epistemology",
-    "inquiry_prompt": "Which of your 'non-attachments' have quietly become a position you defend?"
+    "id": "spinoza-ethics-5p42",
+    "quote": "Blessedness is not the reward of virtue, but virtue itself.",
+    "author": "Baruch Spinoza",
+    "work": "Ethics (trans. Elwes)",
+    "reference": "Part V, Prop. 42 (1677)",
+    "branch": "Ethics",
+    "inquiry_prompt": "If no one ever rewarded or noticed your best conduct, would it still feel like its own satisfaction?"
   },
   "entries": [
+    {
+      "id": "845213efbe46",
+      "title": "Naturalism in Epistemology",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/epistemology-naturalized/",
+      "published_at": "2026-12-05",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Attention"
+      ],
+      "takeaways": [
+        "But it is only relatively recently that it has gone by just that name and received so much focused attention.",
+        "As in other areas of philosophy, questions concerning naturalism's merits are central to recent epistemological debate."
+      ]
+    },
+    {
+      "id": "5ffd90799330",
+      "title": "A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/04/a-modest-proposal-for-the-vindication-and-further-improvement-of-the-hand-finger-convention-guest-post/",
+      "published_at": "2026-12-04",
+      "read_time_min": 12,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Virtue",
+        "Reason"
+      ],
+      "takeaways": [
+        "Indeed, I have little doubt that many a promising reputation has been preserved by the Moderator’s inability to get through the List.",
+        "For I am so deficient in philosophical ingenuity that I can hardly contrive a good Hand, and I have yet to succeed in making a Finger of a bad one. 1 1 .",
+        "It is one of my favourite pieces of writing and I have here freely used and/or adapted much of its language and rhetorical structure."
+      ]
+    },
+    {
+      "id": "1db0fa75029d",
+      "title": "Sanders Foundation Adds New Prize for 2027",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/",
+      "published_at": "2026-12-04",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Mind",
+        "Reference"
+      ],
+      "takeaways": [
+        "Among the foundation’s prize competitions has been one for philosophy of mind .",
+        "The new “ Sanders Prize in Philosophy of Mind (AI/LLM Assisted) ” is described as a “pilot, one-time” prize.",
+        "Both philosophy of mind prizes competitions are being administered by David Sosa (UT Austin) and have the same submission deadline at the end of February."
+      ]
+    },
     {
       "id": "069047966b19",
       "title": "Philosophy of Sport",
@@ -136,54 +194,6 @@
       ],
       "takeaways": [
         "But women have led differently – and now we need them to meet today’s crises"
-      ]
-    },
-    {
-      "id": "4b264faf072a",
-      "title": "Anatomy of a fall",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
-      "published_at": "2026-12-03",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself"
-      ]
-    },
-    {
-      "id": "20ee4f47df07",
-      "title": "Gold man",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
-      "published_at": "2026-12-02",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status"
-      ]
-    },
-    {
-      "id": "c94c9e270589",
-      "title": "The ‘tiny awesome things’ journal",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
-      "published_at": "2026-12-02",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche"
       ]
     }
   ]

@@ -5,14 +5,38 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-04T12:11:30Z</updated>
+  <updated>2026-12-05T05:22:25Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:13</id>
-    <title>Edition 13: Nāgārjuna</title>
+    <id>urn:aporia:edition:14</id>
+    <title>Edition 14: Baruch Spinoza</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-04T12:11:30Z</updated>
-    <summary type="text">“The victorious ones taught emptiness as the letting go of all views; those who make emptiness itself a view are beyond cure.” — Nāgārjuna, Mūlamadhyamakakārikā (13.8 (c. 2nd century CE, paraphrase)). Question: Which of your 'non-attachments' have quietly become a position you defend?</summary>
+    <updated>2026-12-05T05:22:25Z</updated>
+    <summary type="text">“Blessedness is not the reward of virtue, but virtue itself.” — Baruch Spinoza, Ethics (trans. Elwes) (Part V, Prop. 42 (1677)). Question: If no one ever rewarded or noticed your best conduct, would it still feel like its own satisfaction?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:845213efbe46</id>
+    <title>Naturalism in Epistemology</title>
+    <link href="https://plato.stanford.edu/entries/epistemology-naturalized/"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">But it is only relatively recently that it has gone by just that name and received so much focused attention. As in other areas of philosophy, questions concerning naturalism's merits are central to recent epistemological debate.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:5ffd90799330</id>
+    <title>A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)</title>
+    <link href="https://dailynous.com/2026/12/04/a-modest-proposal-for-the-vindication-and-further-improvement-of-the-hand-finger-convention-guest-post/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">Indeed, I have little doubt that many a promising reputation has been preserved by the Moderator’s inability to get through the List. For I am so deficient in philosophical ingenuity that I can hardly contrive a good Hand, and I have yet to succeed in making a Finger of a bad one. 1 1 . It is one of my favourite pieces of writing and I have here freely used and/or adapted much of its language and rhetorical structure.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:1db0fa75029d</id>
+    <title>Sanders Foundation Adds New Prize for 2027</title>
+    <link href="https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Among the foundation’s prize competitions has been one for philosophy of mind . The new “ Sanders Prize in Philosophy of Mind (AI/LLM Assisted) ” is described as a “pilot, one-time” prize. Both philosophy of mind prizes competitions are being administered by David Sosa (UT Austin) and have the same submission deadline at the end of February.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:069047966b19</id>
@@ -69,29 +93,5 @@
     <updated>2026-12-03T00:00:00Z</updated>
     <category term="Existentialism"/>
     <summary type="text">But women have led differently – and now we need them to meet today’s crises</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:4b264faf072a</id>
-    <title>Anatomy of a fall</title>
-    <link href="https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:20ee4f47df07</id>
-    <title>Gold man</title>
-    <link href="https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india"/>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:c94c9e270589</id>
-    <title>The ‘tiny awesome things’ journal</title>
-    <link href="https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope"/>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche</summary>
   </entry>
 </feed>
