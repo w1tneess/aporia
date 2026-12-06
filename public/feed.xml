@@ -5,14 +5,22 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-05T05:22:25Z</updated>
+  <updated>2026-12-06T04:58:20Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:14</id>
-    <title>Edition 14: Baruch Spinoza</title>
+    <id>urn:aporia:edition:15</id>
+    <title>Edition 15: Baruch Spinoza</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-05T05:22:25Z</updated>
-    <summary type="text">“Blessedness is not the reward of virtue, but virtue itself.” — Baruch Spinoza, Ethics (trans. Elwes) (Part V, Prop. 42 (1677)). Question: If no one ever rewarded or noticed your best conduct, would it still feel like its own satisfaction?</summary>
+    <updated>2026-12-06T04:58:20Z</updated>
+    <summary type="text">“All things excellent are as difficult as they are rare.” — Baruch Spinoza, Ethics (trans. Elwes) (Part V, Prop. 42, Scholium (1677)). Question: What excellent thing are you avoiding because it is hard, as though difficulty were evidence against it?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:7eefd63a06d9</id>
+    <title>Art and Ethical Value</title>
+    <link href="https://plato.stanford.edu/entries/art-ethical-value/"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">DuBois asked: &quot;What has Beauty to do with Truth and Goodness?&quot; He answered that &quot;in the world in which I work they are for me unseparated and inseparable.&quot; (DuBois 1926, 292) This thought is echoed over half a… In a 1926 lecture on art,…</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:845213efbe46</id>
@@ -85,13 +93,5 @@
     <updated>2026-12-03T00:00:00Z</updated>
     <category term="Existentialism"/>
     <summary type="text">Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:92251781a192</id>
-    <title>Should women be kings?</title>
-    <link href="https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">But women have led differently – and now we need them to meet today’s crises</summary>
   </entry>
 </feed>

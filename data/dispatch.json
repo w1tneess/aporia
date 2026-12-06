@@ -1,25 +1,44 @@
 {
-  "edition": 14,
-  "updated_at_utc": "2026-12-05T05:22:25Z",
-  "next_update_utc": "2026-12-06T00:00:00Z",
+  "edition": 15,
+  "updated_at_utc": "2026-12-06T04:58:20Z",
+  "next_update_utc": "2026-12-07T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 521,
-    "total_archived": 112,
+    "fetch_duration_ms": 575,
+    "total_archived": 113,
     "corpus_count": 47,
-    "new_entries": 3,
+    "new_entries": 1,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "spinoza-ethics-5p42",
-    "quote": "Blessedness is not the reward of virtue, but virtue itself.",
+    "id": "spinoza-ethics-5p42s",
+    "quote": "All things excellent are as difficult as they are rare.",
     "author": "Baruch Spinoza",
     "work": "Ethics (trans. Elwes)",
-    "reference": "Part V, Prop. 42 (1677)",
+    "reference": "Part V, Prop. 42, Scholium (1677)",
     "branch": "Ethics",
-    "inquiry_prompt": "If no one ever rewarded or noticed your best conduct, would it still feel like its own satisfaction?"
+    "inquiry_prompt": "What excellent thing are you avoiding because it is hard, as though difficulty were evidence against it?"
   },
   "entries": [
+    {
+      "id": "7eefd63a06d9",
+      "title": "Art and Ethical Value",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/art-ethical-value/",
+      "published_at": "2026-12-06",
+      "read_time_min": 6,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Moral",
+        "Truth"
+      ],
+      "takeaways": [
+        "DuBois asked: \"What has Beauty to do with Truth and Goodness?\" He answered that \"in the world in which I work they are for me unseparated and inseparable.\" (DuBois 1926, 292) This thought is echoed over half a…",
+        "In a 1926 lecture on art,…"
+      ]
+    },
     {
       "id": "845213efbe46",
       "title": "Naturalism in Epistemology",
@@ -178,22 +197,6 @@
       ],
       "takeaways": [
         "Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA"
-      ]
-    },
-    {
-      "id": "92251781a192",
-      "title": "Should women be kings?",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "published_at": "2026-12-03",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "But women have led differently – and now we need them to meet today’s crises"
       ]
     }
   ]
