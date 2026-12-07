@@ -1,23 +1,23 @@
 {
-  "edition": 15,
-  "updated_at_utc": "2026-12-06T04:58:20Z",
-  "next_update_utc": "2026-12-07T00:00:00Z",
+  "edition": 16,
+  "updated_at_utc": "2026-12-07T05:23:02Z",
+  "next_update_utc": "2026-12-08T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 575,
+    "fetch_duration_ms": 482,
     "total_archived": 113,
     "corpus_count": 47,
-    "new_entries": 1,
+    "new_entries": 0,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "spinoza-ethics-5p42s",
-    "quote": "All things excellent are as difficult as they are rare.",
+    "id": "spinoza-ethics-4p67",
+    "quote": "A free man thinks of death least of all things; and his wisdom is a meditation not of death but of life.",
     "author": "Baruch Spinoza",
     "work": "Ethics (trans. Elwes)",
-    "reference": "Part V, Prop. 42, Scholium (1677)",
-    "branch": "Ethics",
-    "inquiry_prompt": "What excellent thing are you avoiding because it is hard, as though difficulty were evidence against it?"
+    "reference": "Part IV, Prop. 67 (1677)",
+    "branch": "Existentialism",
+    "inquiry_prompt": "How much of your planning is really fear of an ending, and how much is attention to what you are living now?"
   },
   "entries": [
     {
