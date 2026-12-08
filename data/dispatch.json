@@ -1,25 +1,113 @@
 {
-  "edition": 16,
-  "updated_at_utc": "2026-12-07T05:23:02Z",
-  "next_update_utc": "2026-12-08T00:00:00Z",
+  "edition": 17,
+  "updated_at_utc": "2026-12-08T09:08:12Z",
+  "next_update_utc": "2026-12-09T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 482,
-    "total_archived": 113,
+    "fetch_duration_ms": 506,
+    "total_archived": 118,
     "corpus_count": 47,
-    "new_entries": 0,
+    "new_entries": 5,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "spinoza-ethics-4p67",
-    "quote": "A free man thinks of death least of all things; and his wisdom is a meditation not of death but of life.",
+    "id": "spinoza-ethics-3p6",
+    "quote": "Everything, in so far as it is in itself, endeavours to persist in its own being.",
     "author": "Baruch Spinoza",
     "work": "Ethics (trans. Elwes)",
-    "reference": "Part IV, Prop. 67 (1677)",
-    "branch": "Existentialism",
-    "inquiry_prompt": "How much of your planning is really fear of an ending, and how much is attention to what you are living now?"
+    "reference": "Part III, Prop. 6 (1677)",
+    "branch": "Consciousness",
+    "inquiry_prompt": "Which of your habits is simply this striving to persist, and which would you choose if you were choosing freely?"
   },
   "entries": [
+    {
+      "id": "e8c5e6ecdb89",
+      "title": "Logic and Language in Early Chinese Philosophy",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/chinese-logic-language/",
+      "published_at": "2026-12-08",
+      "read_time_min": 6,
+      "branch": "Language",
+      "tags": [
+        "Language",
+        "Chinese",
+        "Attention"
+      ],
+      "takeaways": [
+        "While growing attention has been paid in recent years to the logical insights and contributions of philosophers of other major traditions of early China, particularly those of the School of Names, scholarship…",
+        "The Mohists played a central role in the debates of philosophers…"
+      ]
+    },
+    {
+      "id": "531f7178ca5f",
+      "title": "The roots weaver",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+      "published_at": "2026-12-07",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist"
+      ]
+    },
+    {
+      "id": "86848f292b55",
+      "title": "Permission to belong",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "published_at": "2026-12-07",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states."
+      ]
+    },
+    {
+      "id": "bb47a6296107",
+      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+      "published_at": "2026-12-07",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Mind"
+      ],
+      "takeaways": [
+        "A new explanation hints at a way for victims to recover their sense of reality"
+      ]
+    },
+    {
+      "id": "41e70f9b3490",
+      "title": "Applying to Graduate Programs in Continental Philosophy",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/07/applying-to-graduate-programs-in-continental-philosophy/",
+      "published_at": "2026-12-07",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Good",
+        "Experience"
+      ],
+      "takeaways": [
+        "The New England Society for Continental Philosophy (NESCP) is publishing a series of blog posts on applying to graduate programs in Continental philosophy.",
+        "According to the NESCP, This project emerged from conversations concerning the status of the online advice around applying to grad school to do Continental philosophy.",
+        "Instead of creating another guide destined to become outdated as history unfolds, we opted to create a series."
+      ]
+    },
     {
       "id": "7eefd63a06d9",
       "title": "Art and Ethical Value",
@@ -113,90 +201,6 @@
         "Indeed, the philosophy of sport as an academic sub-field dates back only to the 1970s.",
         "Yet, in this half-century, it has grown into a vibrant area of philosophical research that promises both to deepen our understanding of sport and to inform sports practice.",
         "Controversies at the elite and professional level have highlighted the ethical dimensions of sport."
-      ]
-    },
-    {
-      "id": "1d96f024d5cd",
-      "title": "When I vanished",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-      "published_at": "2026-12-04",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Awareness",
-        "Self"
-      ],
-      "takeaways": [
-        "Years later, a philosopher helped me understand what I had glimpsed"
-      ]
-    },
-    {
-      "id": "a0ebb25d35fa",
-      "title": "How the ‘surreal’ was drained of its radical potential",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
-      "published_at": "2026-12-04",
-      "read_time_min": 2,
-      "branch": "Language",
-      "tags": [
-        "Language",
-        "Word"
-      ],
-      "takeaways": [
-        "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to"
-      ]
-    },
-    {
-      "id": "55a93645bb79",
-      "title": "Taxation",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/taxation/",
-      "published_at": "2026-12-04",
-      "read_time_min": 6,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Obligation"
-      ],
-      "takeaways": [
-        "Taxes transfer resources from private parties to public actors."
-      ]
-    },
-    {
-      "id": "e5e663ac718d",
-      "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
-      "published_at": "2026-12-03",
-      "read_time_min": 2,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics"
-      ],
-      "takeaways": [
-        "Further details about the program and about AIDE Summer 2027 can be found here ."
-      ]
-    },
-    {
-      "id": "65ce59241f55",
-      "title": "A people’s history of cement",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
-      "published_at": "2026-12-03",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA"
       ]
     }
   ]

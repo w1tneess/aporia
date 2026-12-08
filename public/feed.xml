@@ -5,14 +5,54 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-07T05:23:02Z</updated>
+  <updated>2026-12-08T09:08:12Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:16</id>
-    <title>Edition 16: Baruch Spinoza</title>
+    <id>urn:aporia:edition:17</id>
+    <title>Edition 17: Baruch Spinoza</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-07T05:23:02Z</updated>
-    <summary type="text">“A free man thinks of death least of all things; and his wisdom is a meditation not of death but of life.” — Baruch Spinoza, Ethics (trans. Elwes) (Part IV, Prop. 67 (1677)). Question: How much of your planning is really fear of an ending, and how much is attention to what you are living now?</summary>
+    <updated>2026-12-08T09:08:12Z</updated>
+    <summary type="text">“Everything, in so far as it is in itself, endeavours to persist in its own being.” — Baruch Spinoza, Ethics (trans. Elwes) (Part III, Prop. 6 (1677)). Question: Which of your habits is simply this striving to persist, and which would you choose if you were choosing freely?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:e8c5e6ecdb89</id>
+    <title>Logic and Language in Early Chinese Philosophy</title>
+    <link href="https://plato.stanford.edu/entries/chinese-logic-language/"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">While growing attention has been paid in recent years to the logical insights and contributions of philosophers of other major traditions of early China, particularly those of the School of Names, scholarship… The Mohists played a central role in the debates of philosophers…</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:531f7178ca5f</id>
+    <title>The roots weaver</title>
+    <link href="https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:86848f292b55</id>
+    <title>Permission to belong</title>
+    <link href="https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:bb47a6296107</id>
+    <title>The neuroscience of how gaslighting makes you doubt your own mind</title>
+    <link href="https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">A new explanation hints at a way for victims to recover their sense of reality</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:41e70f9b3490</id>
+    <title>Applying to Graduate Programs in Continental Philosophy</title>
+    <link href="https://dailynous.com/2026/12/07/applying-to-graduate-programs-in-continental-philosophy/"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">The New England Society for Continental Philosophy (NESCP) is publishing a series of blog posts on applying to graduate programs in Continental philosophy. According to the NESCP, This project emerged from conversations concerning the status of the online advice around applying to grad school to do Continental philosophy. Instead of creating another guide destined to become outdated as history unfolds, we opted to create a series.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:7eefd63a06d9</id>
@@ -53,45 +93,5 @@
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="Ethics"/>
     <summary type="text">Indeed, the philosophy of sport as an academic sub-field dates back only to the 1970s. Yet, in this half-century, it has grown into a vibrant area of philosophical research that promises both to deepen our understanding of sport and to inform sports practice. Controversies at the elite and professional level have highlighted the ethical dimensions of sport.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:1d96f024d5cd</id>
-    <title>When I vanished</title>
-    <link href="https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Years later, a philosopher helped me understand what I had glimpsed</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:a0ebb25d35fa</id>
-    <title>How the ‘surreal’ was drained of its radical potential</title>
-    <link href="https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:55a93645bb79</id>
-    <title>Taxation</title>
-    <link href="https://plato.stanford.edu/entries/taxation/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Taxes transfer resources from private parties to public actors.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:e5e663ac718d</id>
-    <title>Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program</title>
-    <link href="https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Further details about the program and about AIDE Summer 2027 can be found here .</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:65ce59241f55</id>
-    <title>A people’s history of cement</title>
-    <link href="https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown"/>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA</summary>
   </entry>
 </feed>
