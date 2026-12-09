@@ -5,14 +5,54 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-08T09:08:12Z</updated>
+  <updated>2026-12-09T08:43:23Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:17</id>
-    <title>Edition 17: Baruch Spinoza</title>
+    <id>urn:aporia:edition:18</id>
+    <title>Edition 18: Albert Camus</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-08T09:08:12Z</updated>
-    <summary type="text">“Everything, in so far as it is in itself, endeavours to persist in its own being.” — Baruch Spinoza, Ethics (trans. Elwes) (Part III, Prop. 6 (1677)). Question: Which of your habits is simply this striving to persist, and which would you choose if you were choosing freely?</summary>
+    <updated>2026-12-09T08:43:23Z</updated>
+    <summary type="text">“The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy.” — Albert Camus, The Myth of Sisyphus (trans. O'Brien) (Final paragraph (1942)). Question: Which repetitive task in your week could be re-read as the struggle itself being enough?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:25af96e7f53d</id>
+    <title>The whole of capitalism</title>
+    <link href="https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">The economic order that made the modern world is as much Asian as European.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:24ad1ef9f739</id>
+    <title>Someone else’s war</title>
+    <link href="https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Like many young Nepalis, I went abroad for work.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:6b7244de8415</id>
+    <title>Your daydreams are stranger than you think</title>
+    <link href="https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2cbbb3e4c5ef</id>
+    <title>APA Issues Letter Defending Philosophy at The New School against Possible Cuts</title>
+    <link href="https://dailynous.com/2026/12/08/apa-issues-letter-defending-philosophy-at-the-new-school-against-possible-cuts/"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">It also occupies a distinctive space in the discipline in North America as one of a small number of programs specializing in continental philosophy. As such, the elimination of the philosophy program at the New School would have an outsized negative impact on the discipline as a whole. .. We understand that the New School is facing a serious budget deficit that must be addressed.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:5252f757f72c</id>
+    <title>James Lesher (1940-2026)</title>
+    <link href="https://dailynous.com/2026/12/08/james-lesher-1940-2026/"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">James Lesher, professor emeritus of philosophy at the University of North Carolina, Chapel Hill, has died. He edited and co-edited several collections of texts, produced a translation of and commentary on the fragments of Xenophanes of Colophon , and authored over 70 articles. Lesher joined the UNC Department of Philosophy in 2007 after having spent forty years as part of the philosophy faculty at the University of Maryland.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:e8c5e6ecdb89</id>
@@ -53,45 +93,5 @@
     <updated>2026-12-07T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">The New England Society for Continental Philosophy (NESCP) is publishing a series of blog posts on applying to graduate programs in Continental philosophy. According to the NESCP, This project emerged from conversations concerning the status of the online advice around applying to grad school to do Continental philosophy. Instead of creating another guide destined to become outdated as history unfolds, we opted to create a series.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:7eefd63a06d9</id>
-    <title>Art and Ethical Value</title>
-    <link href="https://plato.stanford.edu/entries/art-ethical-value/"/>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">DuBois asked: &quot;What has Beauty to do with Truth and Goodness?&quot; He answered that &quot;in the world in which I work they are for me unseparated and inseparable.&quot; (DuBois 1926, 292) This thought is echoed over half a… In a 1926 lecture on art,…</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:845213efbe46</id>
-    <title>Naturalism in Epistemology</title>
-    <link href="https://plato.stanford.edu/entries/epistemology-naturalized/"/>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">But it is only relatively recently that it has gone by just that name and received so much focused attention. As in other areas of philosophy, questions concerning naturalism's merits are central to recent epistemological debate.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:5ffd90799330</id>
-    <title>A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)</title>
-    <link href="https://dailynous.com/2026/12/04/a-modest-proposal-for-the-vindication-and-further-improvement-of-the-hand-finger-convention-guest-post/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">Indeed, I have little doubt that many a promising reputation has been preserved by the Moderator’s inability to get through the List. For I am so deficient in philosophical ingenuity that I can hardly contrive a good Hand, and I have yet to succeed in making a Finger of a bad one. 1 1 . It is one of my favourite pieces of writing and I have here freely used and/or adapted much of its language and rhetorical structure.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:1db0fa75029d</id>
-    <title>Sanders Foundation Adds New Prize for 2027</title>
-    <link href="https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Among the foundation’s prize competitions has been one for philosophy of mind . The new “ Sanders Prize in Philosophy of Mind (AI/LLM Assisted) ” is described as a “pilot, one-time” prize. Both philosophy of mind prizes competitions are being administered by David Sosa (UT Austin) and have the same submission deadline at the end of February.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:069047966b19</id>
-    <title>Philosophy of Sport</title>
-    <link href="https://plato.stanford.edu/entries/sport/"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Indeed, the philosophy of sport as an academic sub-field dates back only to the 1970s. Yet, in this half-century, it has grown into a vibrant area of philosophical research that promises both to deepen our understanding of sport and to inform sports practice. Controversies at the elite and professional level have highlighted the ethical dimensions of sport.</summary>
   </entry>
 </feed>

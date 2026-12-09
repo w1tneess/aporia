@@ -1,25 +1,111 @@
 {
-  "edition": 17,
-  "updated_at_utc": "2026-12-08T09:08:12Z",
-  "next_update_utc": "2026-12-09T00:00:00Z",
+  "edition": 18,
+  "updated_at_utc": "2026-12-09T08:43:23Z",
+  "next_update_utc": "2026-12-10T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 506,
-    "total_archived": 118,
+    "fetch_duration_ms": 478,
+    "total_archived": 123,
     "corpus_count": 47,
     "new_entries": 5,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "spinoza-ethics-3p6",
-    "quote": "Everything, in so far as it is in itself, endeavours to persist in its own being.",
-    "author": "Baruch Spinoza",
-    "work": "Ethics (trans. Elwes)",
-    "reference": "Part III, Prop. 6 (1677)",
-    "branch": "Consciousness",
-    "inquiry_prompt": "Which of your habits is simply this striving to persist, and which would you choose if you were choosing freely?"
+    "id": "camus-sisyphus-happy",
+    "quote": "The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy.",
+    "author": "Albert Camus",
+    "work": "The Myth of Sisyphus (trans. O'Brien)",
+    "reference": "Final paragraph (1942)",
+    "branch": "Existentialism",
+    "inquiry_prompt": "Which repetitive task in your week could be re-read as the struggle itself being enough?"
   },
   "entries": [
+    {
+      "id": "25af96e7f53d",
+      "title": "The whole of capitalism",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "published_at": "2026-12-08",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "The economic order that made the modern world is as much Asian as European."
+      ]
+    },
+    {
+      "id": "24ad1ef9f739",
+      "title": "Someone else’s war",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+      "published_at": "2026-12-08",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "Like many young Nepalis, I went abroad for work."
+      ]
+    },
+    {
+      "id": "6b7244de8415",
+      "title": "Your daydreams are stranger than you think",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+      "published_at": "2026-12-08",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Mind"
+      ],
+      "takeaways": [
+        "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life"
+      ]
+    },
+    {
+      "id": "2cbbb3e4c5ef",
+      "title": "APA Issues Letter Defending Philosophy at The New School against Possible Cuts",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/08/apa-issues-letter-defending-philosophy-at-the-new-school-against-possible-cuts/",
+      "published_at": "2026-12-08",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism",
+        "Freedom"
+      ],
+      "takeaways": [
+        "It also occupies a distinctive space in the discipline in North America as one of a small number of programs specializing in continental philosophy.",
+        "As such, the elimination of the philosophy program at the New School would have an outsized negative impact on the discipline as a whole. ..",
+        "We understand that the New School is facing a serious budget deficit that must be addressed."
+      ]
+    },
+    {
+      "id": "5252f757f72c",
+      "title": "James Lesher (1940-2026)",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/08/james-lesher-1940-2026/",
+      "published_at": "2026-12-08",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics"
+      ],
+      "takeaways": [
+        "James Lesher, professor emeritus of philosophy at the University of North Carolina, Chapel Hill, has died.",
+        "He edited and co-edited several collections of texts, produced a translation of and commentary on the fragments of Xenophanes of Colophon , and authored over 70 articles.",
+        "Lesher joined the UNC Department of Philosophy in 2007 after having spent forty years as part of the philosophy faculty at the University of Maryland."
+      ]
+    },
     {
       "id": "e8c5e6ecdb89",
       "title": "Logic and Language in Early Chinese Philosophy",
@@ -106,101 +192,6 @@
         "The New England Society for Continental Philosophy (NESCP) is publishing a series of blog posts on applying to graduate programs in Continental philosophy.",
         "According to the NESCP, This project emerged from conversations concerning the status of the online advice around applying to grad school to do Continental philosophy.",
         "Instead of creating another guide destined to become outdated as history unfolds, we opted to create a series."
-      ]
-    },
-    {
-      "id": "7eefd63a06d9",
-      "title": "Art and Ethical Value",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/art-ethical-value/",
-      "published_at": "2026-12-06",
-      "read_time_min": 6,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Moral",
-        "Truth"
-      ],
-      "takeaways": [
-        "DuBois asked: \"What has Beauty to do with Truth and Goodness?\" He answered that \"in the world in which I work they are for me unseparated and inseparable.\" (DuBois 1926, 292) This thought is echoed over half a…",
-        "In a 1926 lecture on art,…"
-      ]
-    },
-    {
-      "id": "845213efbe46",
-      "title": "Naturalism in Epistemology",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/epistemology-naturalized/",
-      "published_at": "2026-12-05",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Attention"
-      ],
-      "takeaways": [
-        "But it is only relatively recently that it has gone by just that name and received so much focused attention.",
-        "As in other areas of philosophy, questions concerning naturalism's merits are central to recent epistemological debate."
-      ]
-    },
-    {
-      "id": "5ffd90799330",
-      "title": "A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/04/a-modest-proposal-for-the-vindication-and-further-improvement-of-the-hand-finger-convention-guest-post/",
-      "published_at": "2026-12-04",
-      "read_time_min": 12,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Virtue",
-        "Reason"
-      ],
-      "takeaways": [
-        "Indeed, I have little doubt that many a promising reputation has been preserved by the Moderator’s inability to get through the List.",
-        "For I am so deficient in philosophical ingenuity that I can hardly contrive a good Hand, and I have yet to succeed in making a Finger of a bad one. 1 1 .",
-        "It is one of my favourite pieces of writing and I have here freely used and/or adapted much of its language and rhetorical structure."
-      ]
-    },
-    {
-      "id": "1db0fa75029d",
-      "title": "Sanders Foundation Adds New Prize for 2027",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/",
-      "published_at": "2026-12-04",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mind",
-        "Reference"
-      ],
-      "takeaways": [
-        "Among the foundation’s prize competitions has been one for philosophy of mind .",
-        "The new “ Sanders Prize in Philosophy of Mind (AI/LLM Assisted) ” is described as a “pilot, one-time” prize.",
-        "Both philosophy of mind prizes competitions are being administered by David Sosa (UT Austin) and have the same submission deadline at the end of February."
-      ]
-    },
-    {
-      "id": "069047966b19",
-      "title": "Philosophy of Sport",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/sport/",
-      "published_at": "2026-12-04",
-      "read_time_min": 6,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics"
-      ],
-      "takeaways": [
-        "Indeed, the philosophy of sport as an academic sub-field dates back only to the 1970s.",
-        "Yet, in this half-century, it has grown into a vibrant area of philosophical research that promises both to deepen our understanding of sport and to inform sports practice.",
-        "Controversies at the elite and professional level have highlighted the ethical dimensions of sport."
       ]
     }
   ]
