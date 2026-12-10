@@ -1,197 +1,194 @@
 {
-  "edition": 18,
-  "updated_at_utc": "2026-12-09T08:43:23Z",
-  "next_update_utc": "2026-12-10T00:00:00Z",
+  "edition": 19,
+  "updated_at_utc": "2026-12-10T12:13:05Z",
+  "next_update_utc": "2026-12-11T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 478,
-    "total_archived": 123,
+    "fetch_duration_ms": 466,
+    "total_archived": 133,
     "corpus_count": 47,
-    "new_entries": 5,
+    "new_entries": 10,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "camus-sisyphus-happy",
-    "quote": "The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy.",
+    "id": "camus-tipasa-summer",
+    "quote": "In the midst of winter, I found there was, within me, an invincible summer.",
     "author": "Albert Camus",
-    "work": "The Myth of Sisyphus (trans. O'Brien)",
-    "reference": "Final paragraph (1942)",
+    "work": "Return to Tipasa (trans. O'Brien)",
+    "reference": "Essay (1952)",
     "branch": "Existentialism",
-    "inquiry_prompt": "Which repetitive task in your week could be re-read as the struggle itself being enough?"
+    "inquiry_prompt": "Name a hard season you went through. What in you refused to be extinguished, and where did it come from?"
   },
   "entries": [
     {
-      "id": "25af96e7f53d",
-      "title": "The whole of capitalism",
+      "id": "d5c251e57078",
+      "title": "Pseudo-Scotus",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/pseudo-scotus/",
+      "published_at": "2026-12-10",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology"
+      ],
+      "takeaways": [
+        "Though we don't know who he was, Pseudo-Scotus stands out as one of the most original logicians of the later Middle Ages.",
+        "In their landmark study, Kneale and Kneale remark that he is \"obviously a logician of great ability\" (1978: 283)."
+      ]
+    },
+    {
+      "id": "d83c98980fdc",
+      "title": "Understanding",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/understanding/",
+      "published_at": "2026-12-10",
+      "read_time_min": 6,
+      "branch": "Language",
+      "tags": [
+        "Language",
+        "Concept"
+      ],
+      "takeaways": [
+        "Understanding is a fundamental concept in philosophy, and the desire for understanding pervades everyday life."
+      ]
+    },
+    {
+      "id": "fa65f60b0d58",
+      "title": "Formal Approaches to Social Procedures",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/social-procedures/",
+      "published_at": "2026-12-10",
+      "read_time_min": 6,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Justice"
+      ],
+      "takeaways": [
+        "Social procedures that have algorithmic aspects can often be improved by redesign.",
+        "This holds for voting and other non-coercive decision-making procedures, for match-making, for auctioning, for fair division of estates, and for many procedures of distributive justice.",
+        "The term \"social software\" was coined by Rohit Parikh (2002) for the interdisciplinary enterprise that is concerned with the design and analysis of algorithms that regulate social processes."
+      ]
+    },
+    {
+      "id": "f6f970414492",
+      "title": "Ani",
       "source": "Aeon",
       "source_slug": "aeon",
-      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-      "published_at": "2026-12-08",
+      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+      "published_at": "2026-12-10",
       "read_time_min": 2,
       "branch": "Existentialism",
       "tags": [
         "Existentialism"
       ],
       "takeaways": [
-        "The economic order that made the modern world is as much Asian as European."
+        "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night"
       ]
     },
     {
-      "id": "24ad1ef9f739",
-      "title": "Someone else’s war",
+      "id": "dc8953a7d703",
+      "title": "Our vital systems",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "published_at": "2026-12-10",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "But most nations cannot say which they have, where they are, or whether they’re failing"
+      ]
+    },
+    {
+      "id": "2e026513bdf5",
+      "title": "How to find your way through a cancer diagnosis",
       "source": "Psyche",
       "source_slug": "psyche",
-      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
-      "published_at": "2026-12-08",
+      "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
+      "published_at": "2026-12-10",
       "read_time_min": 2,
       "branch": "Consciousness",
       "tags": [
         "Consciousness"
       ],
       "takeaways": [
-        "Like many young Nepalis, I went abroad for work."
+        "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you"
       ]
     },
     {
-      "id": "6b7244de8415",
-      "title": "Your daydreams are stranger than you think",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
-      "published_at": "2026-12-08",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mind"
-      ],
-      "takeaways": [
-        "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life"
-      ]
-    },
-    {
-      "id": "2cbbb3e4c5ef",
-      "title": "APA Issues Letter Defending Philosophy at The New School against Possible Cuts",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/08/apa-issues-letter-defending-philosophy-at-the-new-school-against-possible-cuts/",
-      "published_at": "2026-12-08",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism",
-        "Freedom"
-      ],
-      "takeaways": [
-        "It also occupies a distinctive space in the discipline in North America as one of a small number of programs specializing in continental philosophy.",
-        "As such, the elimination of the philosophy program at the New School would have an outsized negative impact on the discipline as a whole. ..",
-        "We understand that the New School is facing a serious budget deficit that must be addressed."
-      ]
-    },
-    {
-      "id": "5252f757f72c",
-      "title": "James Lesher (1940-2026)",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/08/james-lesher-1940-2026/",
-      "published_at": "2026-12-08",
+      "id": "097279a397e9",
+      "title": "The mystery of ‘Green Arabia’",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+      "published_at": "2026-12-09",
       "read_time_min": 2,
       "branch": "Ethics",
       "tags": [
-        "Ethics"
+        "Ethics",
+        "Right"
       ],
       "takeaways": [
-        "James Lesher, professor emeritus of philosophy at the University of North Carolina, Chapel Hill, has died.",
-        "He edited and co-edited several collections of texts, produced a translation of and commentary on the fragments of Xenophanes of Colophon , and authored over 70 articles.",
-        "Lesher joined the UNC Department of Philosophy in 2007 after having spent forty years as part of the philosophy faculty at the University of Maryland."
+        "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate"
       ]
     },
     {
-      "id": "e8c5e6ecdb89",
-      "title": "Logic and Language in Early Chinese Philosophy",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/chinese-logic-language/",
-      "published_at": "2026-12-08",
-      "read_time_min": 6,
-      "branch": "Language",
-      "tags": [
-        "Language",
-        "Chinese",
-        "Attention"
-      ],
-      "takeaways": [
-        "While growing attention has been paid in recent years to the logical insights and contributions of philosophers of other major traditions of early China, particularly those of the School of Names, scholarship…",
-        "The Mohists played a central role in the debates of philosophers…"
-      ]
-    },
-    {
-      "id": "531f7178ca5f",
-      "title": "The roots weaver",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
-      "published_at": "2026-12-07",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist"
-      ]
-    },
-    {
-      "id": "86848f292b55",
-      "title": "Permission to belong",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-      "published_at": "2026-12-07",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states."
-      ]
-    },
-    {
-      "id": "bb47a6296107",
-      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+      "id": "5d5e2327d861",
+      "title": "Karl Ove Knausgård: writing for myself",
       "source": "Psyche",
       "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
-      "published_at": "2026-12-07",
+      "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
+      "published_at": "2026-12-09",
       "read_time_min": 2,
       "branch": "Consciousness",
       "tags": [
-        "Consciousness",
-        "Mind"
+        "Consciousness"
       ],
       "takeaways": [
-        "A new explanation hints at a way for victims to recover their sense of reality"
+        "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche"
       ]
     },
     {
-      "id": "41e70f9b3490",
-      "title": "Applying to Graduate Programs in Continental Philosophy",
+      "id": "93765c0d0adb",
+      "title": "What an ancient Chinese parable tells us about caring well",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+      "published_at": "2026-12-09",
+      "read_time_min": 2,
+      "branch": "Eastern Philosophy",
+      "tags": [
+        "Eastern Philosophy",
+        "Chinese"
+      ],
+      "takeaways": [
+        "From infants to animals, many of those we care for can’t tell us what they need."
+      ]
+    },
+    {
+      "id": "95199a2e6240",
+      "title": "Where “The Most Impactful Research Is Getting Done” in Philosophy",
       "source": "Daily Nous",
       "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/07/applying-to-graduate-programs-in-continental-philosophy/",
-      "published_at": "2026-12-07",
+      "url": "https://dailynous.com/2026/12/09/where-the-most-impactful-research-is-getting-done-in-philosophy/",
+      "published_at": "2026-12-09",
       "read_time_min": 2,
       "branch": "Consciousness",
       "tags": [
         "Consciousness",
-        "Good",
-        "Experience"
+        "Mind",
+        "Reason"
       ],
       "takeaways": [
-        "The New England Society for Continental Philosophy (NESCP) is publishing a series of blog posts on applying to graduate programs in Continental philosophy.",
-        "According to the NESCP, This project emerged from conversations concerning the status of the online advice around applying to grad school to do Continental philosophy.",
-        "Instead of creating another guide destined to become outdated as history unfolds, we opted to create a series."
+        "He made it for a few reasons, he says: The first is that it might help philosophers make the case for their departments to deans and provosts.",
+        "I have my own department partly in mind here, as I explain below.",
+        "The second is that it might help prospective grad students figure out where a lot of the field’s most impactful research is getting done."
       ]
     }
   ]

@@ -1,17 +1,15 @@
 {
   "https://plato.stanford.edu/rss/sep.xml": {
-    "etag": "\"6b16f8a8-3c33\"",
-    "last_modified": "Mon, 07 Dec 2026 18:19:20 GMT"
+    "etag": "\"6b1a17f5-3db3\"",
+    "last_modified": "Thu, 10 Dec 2026 03:09:41 GMT"
   },
   "https://iep.utm.edu/feed/": {
-    "etag": "\"1b706ef772901214452ab8ae70223693-gzip\"",
-    "last_modified": "Wed, 09 Dec 2026 07:04:51 GMT"
+    "etag": "\"9643e6789aef3327c1c22be07cafde68-gzip\"",
+    "last_modified": "Thu, 10 Dec 2026 06:06:12 GMT"
   },
-  "https://aeon.co/feed.rss": {
-    "etag": "W/\"e5baf833742eff09707f5ac3fc10014a\""
-  },
+  "https://aeon.co/feed.rss": {},
   "https://psyche.co/feed": {},
   "https://dailynous.com/feed/": {
-    "etag": "\"02da0c9ef6e8eb68c258aa73c3f274ce-gzip\""
+    "etag": "\"10902bdda24eeff3472e6394e84a0600-gzip\""
   }
 }
