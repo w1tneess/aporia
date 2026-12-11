@@ -1,25 +1,149 @@
 {
-  "edition": 19,
-  "updated_at_utc": "2026-12-10T12:13:05Z",
-  "next_update_utc": "2026-12-11T00:00:00Z",
+  "edition": 20,
+  "updated_at_utc": "2026-12-11T12:57:00Z",
+  "next_update_utc": "2026-12-12T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 466,
-    "total_archived": 133,
+    "fetch_duration_ms": 494,
+    "total_archived": 140,
     "corpus_count": 47,
-    "new_entries": 10,
+    "new_entries": 7,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "camus-tipasa-summer",
-    "quote": "In the midst of winter, I found there was, within me, an invincible summer.",
+    "id": "camus-rebel",
+    "quote": "I rebel—therefore we exist.",
     "author": "Albert Camus",
-    "work": "Return to Tipasa (trans. O'Brien)",
-    "reference": "Essay (1952)",
-    "branch": "Existentialism",
-    "inquiry_prompt": "Name a hard season you went through. What in you refused to be extinguished, and where did it come from?"
+    "work": "The Rebel (trans. Bower)",
+    "reference": "Part I (1951)",
+    "branch": "Ethics",
+    "inquiry_prompt": "Think of the last time you said 'no'. Whose dignity were you defending besides your own?"
   },
   "entries": [
+    {
+      "id": "9db291f05a00",
+      "title": "Neo-Kantianism",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/neo-kantianism/",
+      "published_at": "2026-12-11",
+      "read_time_min": 6,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Kantian"
+      ],
+      "takeaways": [
+        "Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War."
+      ]
+    },
+    {
+      "id": "60a3ccd83659",
+      "title": "Legal Probabilism",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/legal-probabilism/",
+      "published_at": "2026-12-11",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Evidence"
+      ],
+      "takeaways": [
+        "Legal probabilism is a research program that relies on probability theory to analyze, model and improve the evaluation of evidence and the process of decision-making in trial proceedings.",
+        "While the expression \"legal probabilism\" seems to have been coined by Haack (2014), the underlying idea can be traced back to the early days of probability theory (see, for example, Bernoulli 1713).",
+        "Another term that is sometimes encountered in the literature is \"trial by mathematics\" coined by Tribe (1971)."
+      ]
+    },
+    {
+      "id": "7a2ec62b37c2",
+      "title": "Teleological Theories of Mental Content",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/content-teleological/",
+      "published_at": "2026-12-11",
+      "read_time_min": 6,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Mental"
+      ],
+      "takeaways": [
+        "On a representational theory of thought, this involves a representation of blossoms forming."
+      ]
+    },
+    {
+      "id": "cec0fa02bfd9",
+      "title": "The vindication of Ernst Mach?",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "published_at": "2026-12-11",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "Is physics meant to describe reality – or only what we observe?",
+        "His explosive quarrel with Max Planck may finally be settled"
+      ]
+    },
+    {
+      "id": "2fb62c2280e1",
+      "title": "Matrescence",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
+      "published_at": "2026-12-11",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche"
+      ]
+    },
+    {
+      "id": "93a67ae631b9",
+      "title": "The ride of his life",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
+      "published_at": "2026-12-11",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Good"
+      ],
+      "takeaways": [
+        "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone.",
+        "You come up to the surface, catch your breath, and paddle back out"
+      ]
+    },
+    {
+      "id": "aa9845262d3f",
+      "title": "Nanay from Antwerp to Hong Kong",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/10/nanay-from-antwerp-to-hong-kong/",
+      "published_at": "2026-12-10",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Perception",
+        "Perception"
+      ],
+      "takeaways": [
+        "Bence Nanay , currently professor of philosophy at the University of Antwerp, will be moving to the Department of Philosophy at the University of Hong Kong.",
+        "Professor Nanay works mainly in philosophy of mind (especially philosophy of perception) and aesthetics.",
+        "Nanay will take up his new position as Chair Professor at Hong Kong in January, 2027."
+      ]
+    },
     {
       "id": "d5c251e57078",
       "title": "Pseudo-Scotus",
@@ -71,124 +195,6 @@
         "Social procedures that have algorithmic aspects can often be improved by redesign.",
         "This holds for voting and other non-coercive decision-making procedures, for match-making, for auctioning, for fair division of estates, and for many procedures of distributive justice.",
         "The term \"social software\" was coined by Rohit Parikh (2002) for the interdisciplinary enterprise that is concerned with the design and analysis of algorithms that regulate social processes."
-      ]
-    },
-    {
-      "id": "f6f970414492",
-      "title": "Ani",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
-      "published_at": "2026-12-10",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night"
-      ]
-    },
-    {
-      "id": "dc8953a7d703",
-      "title": "Our vital systems",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-      "published_at": "2026-12-10",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "But most nations cannot say which they have, where they are, or whether they’re failing"
-      ]
-    },
-    {
-      "id": "2e026513bdf5",
-      "title": "How to find your way through a cancer diagnosis",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
-      "published_at": "2026-12-10",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you"
-      ]
-    },
-    {
-      "id": "097279a397e9",
-      "title": "The mystery of ‘Green Arabia’",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-      "published_at": "2026-12-09",
-      "read_time_min": 2,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Right"
-      ],
-      "takeaways": [
-        "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate"
-      ]
-    },
-    {
-      "id": "5d5e2327d861",
-      "title": "Karl Ove Knausgård: writing for myself",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
-      "published_at": "2026-12-09",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche"
-      ]
-    },
-    {
-      "id": "93765c0d0adb",
-      "title": "What an ancient Chinese parable tells us about caring well",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
-      "published_at": "2026-12-09",
-      "read_time_min": 2,
-      "branch": "Eastern Philosophy",
-      "tags": [
-        "Eastern Philosophy",
-        "Chinese"
-      ],
-      "takeaways": [
-        "From infants to animals, many of those we care for can’t tell us what they need."
-      ]
-    },
-    {
-      "id": "95199a2e6240",
-      "title": "Where “The Most Impactful Research Is Getting Done” in Philosophy",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/09/where-the-most-impactful-research-is-getting-done-in-philosophy/",
-      "published_at": "2026-12-09",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mind",
-        "Reason"
-      ],
-      "takeaways": [
-        "He made it for a few reasons, he says: The first is that it might help philosophers make the case for their departments to deans and provosts.",
-        "I have my own department partly in mind here, as I explain below.",
-        "The second is that it might help prospective grad students figure out where a lot of the field’s most impactful research is getting done."
       ]
     }
   ]

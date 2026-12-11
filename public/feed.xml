@@ -5,14 +5,70 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-10T12:13:05Z</updated>
+  <updated>2026-12-11T12:57:00Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:19</id>
-    <title>Edition 19: Albert Camus</title>
+    <id>urn:aporia:edition:20</id>
+    <title>Edition 20: Albert Camus</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-10T12:13:05Z</updated>
-    <summary type="text">“In the midst of winter, I found there was, within me, an invincible summer.” — Albert Camus, Return to Tipasa (trans. O'Brien) (Essay (1952)). Question: Name a hard season you went through. What in you refused to be extinguished, and where did it come from?</summary>
+    <updated>2026-12-11T12:57:00Z</updated>
+    <summary type="text">“I rebel—therefore we exist.” — Albert Camus, The Rebel (trans. Bower) (Part I (1951)). Question: Think of the last time you said 'no'. Whose dignity were you defending besides your own?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:9db291f05a00</id>
+    <title>Neo-Kantianism</title>
+    <link href="https://plato.stanford.edu/entries/neo-kantianism/"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:60a3ccd83659</id>
+    <title>Legal Probabilism</title>
+    <link href="https://plato.stanford.edu/entries/legal-probabilism/"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">Legal probabilism is a research program that relies on probability theory to analyze, model and improve the evaluation of evidence and the process of decision-making in trial proceedings. While the expression &quot;legal probabilism&quot; seems to have been coined by Haack (2014), the underlying idea can be traced back to the early days of probability theory (see, for example, Bernoulli 1713). Another term that is sometimes encountered in the literature is &quot;trial by mathematics&quot; coined by Tribe (1971).</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:7a2ec62b37c2</id>
+    <title>Teleological Theories of Mental Content</title>
+    <link href="https://plato.stanford.edu/entries/content-teleological/"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">On a representational theory of thought, this involves a representation of blossoms forming.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:cec0fa02bfd9</id>
+    <title>The vindication of Ernst Mach?</title>
+    <link href="https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2fb62c2280e1</id>
+    <title>Matrescence</title>
+    <link href="https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:93a67ae631b9</id>
+    <title>The ride of his life</title>
+    <link href="https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">The big wave surfer Andrew Cotton says you get one good ride and then it’s gone. You come up to the surface, catch your breath, and paddle back out</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:aa9845262d3f</id>
+    <title>Nanay from Antwerp to Hong Kong</title>
+    <link href="https://dailynous.com/2026/12/10/nanay-from-antwerp-to-hong-kong/"/>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Bence Nanay , currently professor of philosophy at the University of Antwerp, will be moving to the Department of Philosophy at the University of Hong Kong. Professor Nanay works mainly in philosophy of mind (especially philosophy of perception) and aesthetics. Nanay will take up his new position as Chair Professor at Hong Kong in January, 2027.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:d5c251e57078</id>
@@ -37,61 +93,5 @@
     <updated>2026-12-10T00:00:00Z</updated>
     <category term="Ethics"/>
     <summary type="text">Social procedures that have algorithmic aspects can often be improved by redesign. This holds for voting and other non-coercive decision-making procedures, for match-making, for auctioning, for fair division of estates, and for many procedures of distributive justice. The term &quot;social software&quot; was coined by Rohit Parikh (2002) for the interdisciplinary enterprise that is concerned with the design and analysis of algorithms that regulate social processes.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:f6f970414492</id>
-    <title>Ani</title>
-    <link href="https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:dc8953a7d703</id>
-    <title>Our vital systems</title>
-    <link href="https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">But most nations cannot say which they have, where they are, or whether they’re failing</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:2e026513bdf5</id>
-    <title>How to find your way through a cancer diagnosis</title>
-    <link href="https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:097279a397e9</id>
-    <title>The mystery of ‘Green Arabia’</title>
-    <link href="https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:5d5e2327d861</id>
-    <title>Karl Ove Knausgård: writing for myself</title>
-    <link href="https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:93765c0d0adb</id>
-    <title>What an ancient Chinese parable tells us about caring well</title>
-    <link href="https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="Eastern Philosophy"/>
-    <summary type="text">From infants to animals, many of those we care for can’t tell us what they need.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:95199a2e6240</id>
-    <title>Where “The Most Impactful Research Is Getting Done” in Philosophy</title>
-    <link href="https://dailynous.com/2026/12/09/where-the-most-impactful-research-is-getting-done-in-philosophy/"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">He made it for a few reasons, he says: The first is that it might help philosophers make the case for their departments to deans and provosts. I have my own department partly in mind here, as I explain below. The second is that it might help prospective grad students figure out where a lot of the field’s most impactful research is getting done.</summary>
   </entry>
 </feed>
