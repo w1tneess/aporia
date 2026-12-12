@@ -5,14 +5,30 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-11T12:57:00Z</updated>
+  <updated>2026-12-12T13:04:39Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:20</id>
-    <title>Edition 20: Albert Camus</title>
+    <id>urn:aporia:edition:21</id>
+    <title>Edition 21: Albert Camus</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-11T12:57:00Z</updated>
-    <summary type="text">“I rebel—therefore we exist.” — Albert Camus, The Rebel (trans. Bower) (Part I (1951)). Question: Think of the last time you said 'no'. Whose dignity were you defending besides your own?</summary>
+    <updated>2026-12-12T13:04:39Z</updated>
+    <summary type="text">“The only means of fighting a plague is common decency.” — Albert Camus, The Plague (trans. Gilbert) (Part II (1947)). Question: What small, unglamorous duty is yours today that no grand theory could replace?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:e42094e8fa50</id>
+    <title>A Tenured Trans Philosopher Resigns</title>
+    <link href="https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Marshall specializes in the history of modern philosophy and is the author of The Spiritual Automaton: Spinoza’s Science of the Mind (OUP), among other works. She writes : Since the pandemic, I had been teaching a good deal remotely, online, because Florida is so hostile to trans people. Since the White House added transgender activism to the terrorism watchlist in April, therefore, I have been concerned about being targeted.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:b928bf420ec8</id>
+    <title>Klugman Wins Sanders Early Modern Prize</title>
+    <link href="https://dailynous.com/2026/12/11/klugman-wins-sanders-early-modern-prize/"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">The Marc Sanders Foundation has awarded its Prize in Early Modern Philosophy to Daniel Klugman , a doctoral student at Princeton University. How, then, does Leibniz distinguish an enthusiast from a possessor of divine faith? The prize is $5,000 and publication of the paper in Oxford Studies in Early Modern Philosophy .</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:9db291f05a00</id>
@@ -77,21 +93,5 @@
     <updated>2026-12-10T00:00:00Z</updated>
     <category term="Epistemology"/>
     <summary type="text">Though we don't know who he was, Pseudo-Scotus stands out as one of the most original logicians of the later Middle Ages. In their landmark study, Kneale and Kneale remark that he is &quot;obviously a logician of great ability&quot; (1978: 283).</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:d83c98980fdc</id>
-    <title>Understanding</title>
-    <link href="https://plato.stanford.edu/entries/understanding/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">Understanding is a fundamental concept in philosophy, and the desire for understanding pervades everyday life.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:fa65f60b0d58</id>
-    <title>Formal Approaches to Social Procedures</title>
-    <link href="https://plato.stanford.edu/entries/social-procedures/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Social procedures that have algorithmic aspects can often be improved by redesign. This holds for voting and other non-coercive decision-making procedures, for match-making, for auctioning, for fair division of estates, and for many procedures of distributive justice. The term &quot;social software&quot; was coined by Rohit Parikh (2002) for the interdisciplinary enterprise that is concerned with the design and analysis of algorithms that regulate social processes.</summary>
   </entry>
 </feed>
