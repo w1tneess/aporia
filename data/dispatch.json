@@ -1,23 +1,23 @@
 {
-  "edition": 21,
-  "updated_at_utc": "2026-12-12T13:04:39Z",
-  "next_update_utc": "2026-12-13T00:00:00Z",
+  "edition": 22,
+  "updated_at_utc": "2026-12-13T10:55:55Z",
+  "next_update_utc": "2026-12-14T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 564,
+    "fetch_duration_ms": 561,
     "total_archived": 142,
     "corpus_count": 47,
-    "new_entries": 2,
+    "new_entries": 0,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "camus-plague-decency",
-    "quote": "The only means of fighting a plague is common decency.",
-    "author": "Albert Camus",
-    "work": "The Plague (trans. Gilbert)",
-    "reference": "Part II (1947)",
+    "id": "weil-attention-generosity",
+    "quote": "Attention is the rarest and purest form of generosity.",
+    "author": "Simone Weil",
+    "work": "Letter to Joë Bousquet",
+    "reference": "13 April 1942",
     "branch": "Ethics",
-    "inquiry_prompt": "What small, unglamorous duty is yours today that no grand theory could replace?"
+    "inquiry_prompt": "Who needed your undivided attention this week and received only a fraction of it?"
   },
   "entries": [
     {
