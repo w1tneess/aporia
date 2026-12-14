@@ -5,14 +5,38 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-13T10:55:55Z</updated>
+  <updated>2026-12-14T11:42:50Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:22</id>
-    <title>Edition 22: Simone Weil</title>
+    <id>urn:aporia:edition:23</id>
+    <title>Edition 23: Simone Weil</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-13T10:55:55Z</updated>
-    <summary type="text">“Attention is the rarest and purest form of generosity.” — Simone Weil, Letter to Joë Bousquet (13 April 1942). Question: Who needed your undivided attention this week and received only a fraction of it?</summary>
+    <updated>2026-12-14T11:42:50Z</updated>
+    <summary type="text">“Absolutely unmixed attention is prayer.” — Simone Weil, Gravity and Grace (trans. Crawford) ('Attention and Will' (1947)). Question: For two minutes, attend to one thing with nothing mixed in. What was the first thing that tried to mix in?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:07302b8b9b7f</id>
+    <title>Do forests feel?</title>
+    <link href="https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:37bf704156de</id>
+    <title>Liberal absolutism</title>
+    <link href="https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:7de13ccda55a</id>
+    <title>Are bedtime sounds actually helpful for getting to sleep?</title>
+    <link href="https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:e42094e8fa50</id>
@@ -69,29 +93,5 @@
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:93a67ae631b9</id>
-    <title>The ride of his life</title>
-    <link href="https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">The big wave surfer Andrew Cotton says you get one good ride and then it’s gone. You come up to the surface, catch your breath, and paddle back out</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:aa9845262d3f</id>
-    <title>Nanay from Antwerp to Hong Kong</title>
-    <link href="https://dailynous.com/2026/12/10/nanay-from-antwerp-to-hong-kong/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Bence Nanay , currently professor of philosophy at the University of Antwerp, will be moving to the Department of Philosophy at the University of Hong Kong. Professor Nanay works mainly in philosophy of mind (especially philosophy of perception) and aesthetics. Nanay will take up his new position as Chair Professor at Hong Kong in January, 2027.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:d5c251e57078</id>
-    <title>Pseudo-Scotus</title>
-    <link href="https://plato.stanford.edu/entries/pseudo-scotus/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">Though we don't know who he was, Pseudo-Scotus stands out as one of the most original logicians of the later Middle Ages. In their landmark study, Kneale and Kneale remark that he is &quot;obviously a logician of great ability&quot; (1978: 283).</summary>
   </entry>
 </feed>

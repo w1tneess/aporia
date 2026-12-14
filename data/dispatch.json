@@ -1,25 +1,73 @@
 {
-  "edition": 22,
-  "updated_at_utc": "2026-12-13T10:55:55Z",
-  "next_update_utc": "2026-12-14T00:00:00Z",
+  "edition": 23,
+  "updated_at_utc": "2026-12-14T11:42:50Z",
+  "next_update_utc": "2026-12-15T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 561,
-    "total_archived": 142,
+    "fetch_duration_ms": 599,
+    "total_archived": 145,
     "corpus_count": 47,
-    "new_entries": 0,
+    "new_entries": 3,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "weil-attention-generosity",
-    "quote": "Attention is the rarest and purest form of generosity.",
+    "id": "weil-attention-prayer",
+    "quote": "Absolutely unmixed attention is prayer.",
     "author": "Simone Weil",
-    "work": "Letter to Joë Bousquet",
-    "reference": "13 April 1942",
-    "branch": "Ethics",
-    "inquiry_prompt": "Who needed your undivided attention this week and received only a fraction of it?"
+    "work": "Gravity and Grace (trans. Crawford)",
+    "reference": "'Attention and Will' (1947)",
+    "branch": "Consciousness",
+    "inquiry_prompt": "For two minutes, attend to one thing with nothing mixed in. What was the first thing that tried to mix in?"
   },
   "entries": [
+    {
+      "id": "07302b8b9b7f",
+      "title": "Do forests feel?",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+      "published_at": "2026-12-14",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science"
+      ]
+    },
+    {
+      "id": "37bf704156de",
+      "title": "Liberal absolutism",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+      "published_at": "2026-12-14",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent"
+      ]
+    },
+    {
+      "id": "7de13ccda55a",
+      "title": "Are bedtime sounds actually helpful for getting to sleep?",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
+      "published_at": "2026-12-14",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids"
+      ]
+    },
     {
       "id": "e42094e8fa50",
       "title": "A Tenured Trans Philosopher Resigns",
@@ -144,61 +192,6 @@
       ],
       "takeaways": [
         "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche"
-      ]
-    },
-    {
-      "id": "93a67ae631b9",
-      "title": "The ride of his life",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
-      "published_at": "2026-12-11",
-      "read_time_min": 2,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Good"
-      ],
-      "takeaways": [
-        "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone.",
-        "You come up to the surface, catch your breath, and paddle back out"
-      ]
-    },
-    {
-      "id": "aa9845262d3f",
-      "title": "Nanay from Antwerp to Hong Kong",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/10/nanay-from-antwerp-to-hong-kong/",
-      "published_at": "2026-12-10",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Perception",
-        "Perception"
-      ],
-      "takeaways": [
-        "Bence Nanay , currently professor of philosophy at the University of Antwerp, will be moving to the Department of Philosophy at the University of Hong Kong.",
-        "Professor Nanay works mainly in philosophy of mind (especially philosophy of perception) and aesthetics.",
-        "Nanay will take up his new position as Chair Professor at Hong Kong in January, 2027."
-      ]
-    },
-    {
-      "id": "d5c251e57078",
-      "title": "Pseudo-Scotus",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/pseudo-scotus/",
-      "published_at": "2026-12-10",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology"
-      ],
-      "takeaways": [
-        "Though we don't know who he was, Pseudo-Scotus stands out as one of the most original logicians of the later Middle Ages.",
-        "In their landmark study, Kneale and Kneale remark that he is \"obviously a logician of great ability\" (1978: 283)."
       ]
     }
   ]
