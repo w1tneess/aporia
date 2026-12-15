@@ -1,25 +1,167 @@
 {
-  "edition": 23,
-  "updated_at_utc": "2026-12-14T11:42:50Z",
-  "next_update_utc": "2026-12-15T00:00:00Z",
+  "edition": 24,
+  "updated_at_utc": "2026-12-15T17:45:41Z",
+  "next_update_utc": "2026-12-16T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 599,
-    "total_archived": 145,
+    "fetch_duration_ms": 720,
+    "total_archived": 153,
     "corpus_count": 47,
-    "new_entries": 3,
+    "new_entries": 8,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "weil-attention-prayer",
-    "quote": "Absolutely unmixed attention is prayer.",
+    "id": "weil-neighbor-suffering",
+    "quote": "The love of our neighbor in all its fullness simply means being able to say to him: 'What are you going through?'",
     "author": "Simone Weil",
-    "work": "Gravity and Grace (trans. Crawford)",
-    "reference": "'Attention and Will' (1947)",
-    "branch": "Consciousness",
-    "inquiry_prompt": "For two minutes, attend to one thing with nothing mixed in. What was the first thing that tried to mix in?"
+    "work": "Waiting for God (trans. Craufurd)",
+    "reference": "'Forms of the Implicit Love of God' (1950)",
+    "branch": "Ethics",
+    "inquiry_prompt": "Whom could you ask that question this week, and then stay quiet long enough to hear the answer?"
   },
   "entries": [
+    {
+      "id": "63608cc3ec64",
+      "title": "Model Theory",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/model-theory/",
+      "published_at": "2026-12-15",
+      "read_time_min": 6,
+      "branch": "Language",
+      "tags": [
+        "Language"
+      ],
+      "takeaways": [
+        "Model theory began with the study of formal languages and their interpretations, and of the kinds of classification that a particular formal language can make.",
+        "Mainstream model theory is now a sophisticated branch of mathematics (see the entry on first-order model theory)."
+      ]
+    },
+    {
+      "id": "346399ff6c26",
+      "title": "Common Knowledge",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/common-knowledge/",
+      "published_at": "2026-12-15",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Knowledge",
+        "Proposition"
+      ],
+      "takeaways": [
+        "A proposition (A) is mutual knowledge among a set of agents if each agent knows that (A).",
+        "Mutual knowledge by itself implies nothing about what, if any, knowledge anyone attributes to anyone else.",
+        "That the instructor will be late is mutual knowledge, but each student might think only she knows the instructor will be late."
+      ]
+    },
+    {
+      "id": "1c35cb81fea3",
+      "title": "Structural limits",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "published_at": "2026-12-15",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "But predicting a protein’s shape is not the same as understanding why it folds"
+      ]
+    },
+    {
+      "id": "25817715dabd",
+      "title": "I think about birds",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
+      "published_at": "2026-12-15",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche"
+      ]
+    },
+    {
+      "id": "b350104c14a6",
+      "title": "Horseback spirituality",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
+      "published_at": "2026-12-15",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "What Jazz, my sweet English cob, taught me about the joy of devotion"
+      ]
+    },
+    {
+      "id": "893fcf9b5c1d",
+      "title": "AI & the Demand for College Professors",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/",
+      "published_at": "2026-12-15",
+      "read_time_min": 3,
+      "branch": "Language",
+      "tags": [
+        "Language",
+        "Responsibility",
+        "Evidence"
+      ],
+      "takeaways": [
+        "For one thing, rampant AI use by students (licit or illicit) diminishes the signaling value of a college degree to prospective employers.",
+        "Readers may recall that a dean at Boston University suggested replacing striking TAs with AI over two years ago .",
+        "The article also pointed to legislation in neighboring New York State that the CUNY faculty union helped craft that aims to protect faculty jobs from AI."
+      ]
+    },
+    {
+      "id": "2d1cb4206abf",
+      "title": "Hilde Lindemann (1947-2026)",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/",
+      "published_at": "2026-12-14",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics"
+      ],
+      "takeaways": [
+        "Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died.",
+        "Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy of the family, and philosophical issues regarding dementia.",
+        "I started out working as a freelance copyeditor for several university presses, because that was work I could do with one hand while diapering my babies with the other."
+      ]
+    },
+    {
+      "id": "0673ce2024d5",
+      "title": "New Digital Editions of Kant’s Writings",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/14/new-digital-editions-of-kants-writings/",
+      "published_at": "2026-12-14",
+      "read_time_min": 2,
+      "branch": "Language",
+      "tags": [
+        "Language",
+        "Word"
+      ],
+      "takeaways": [
+        "Kant Atlas is a new site containing searchable digital transcriptions of the Academy Edition of Kant’s works—28 volumes containing over 21,594 pages.",
+        "Infantino had previously created digital editions of the works of Hegel and Schelling.",
+        "One can also search for particular words and phrases to find out where they appear in the entire collection."
+      ]
+    },
     {
       "id": "07302b8b9b7f",
       "title": "Do forests feel?",
@@ -50,148 +192,6 @@
       ],
       "takeaways": [
         "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent"
-      ]
-    },
-    {
-      "id": "7de13ccda55a",
-      "title": "Are bedtime sounds actually helpful for getting to sleep?",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
-      "published_at": "2026-12-14",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids"
-      ]
-    },
-    {
-      "id": "e42094e8fa50",
-      "title": "A Tenured Trans Philosopher Resigns",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/",
-      "published_at": "2026-12-11",
-      "read_time_min": 3,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mind",
-        "Justice"
-      ],
-      "takeaways": [
-        "Marshall specializes in the history of modern philosophy and is the author of The Spiritual Automaton: Spinoza’s Science of the Mind (OUP), among other works.",
-        "She writes : Since the pandemic, I had been teaching a good deal remotely, online, because Florida is so hostile to trans people.",
-        "Since the White House added transgender activism to the terrorism watchlist in April, therefore, I have been concerned about being targeted."
-      ]
-    },
-    {
-      "id": "b928bf420ec8",
-      "title": "Klugman Wins Sanders Early Modern Prize",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/11/klugman-wins-sanders-early-modern-prize/",
-      "published_at": "2026-12-11",
-      "read_time_min": 2,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Reason",
-        "Experience"
-      ],
-      "takeaways": [
-        "The Marc Sanders Foundation has awarded its Prize in Early Modern Philosophy to Daniel Klugman , a doctoral student at Princeton University.",
-        "How, then, does Leibniz distinguish an enthusiast from a possessor of divine faith?",
-        "The prize is $5,000 and publication of the paper in Oxford Studies in Early Modern Philosophy ."
-      ]
-    },
-    {
-      "id": "9db291f05a00",
-      "title": "Neo-Kantianism",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/neo-kantianism/",
-      "published_at": "2026-12-11",
-      "read_time_min": 6,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Kantian"
-      ],
-      "takeaways": [
-        "Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War."
-      ]
-    },
-    {
-      "id": "60a3ccd83659",
-      "title": "Legal Probabilism",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/legal-probabilism/",
-      "published_at": "2026-12-11",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Evidence"
-      ],
-      "takeaways": [
-        "Legal probabilism is a research program that relies on probability theory to analyze, model and improve the evaluation of evidence and the process of decision-making in trial proceedings.",
-        "While the expression \"legal probabilism\" seems to have been coined by Haack (2014), the underlying idea can be traced back to the early days of probability theory (see, for example, Bernoulli 1713).",
-        "Another term that is sometimes encountered in the literature is \"trial by mathematics\" coined by Tribe (1971)."
-      ]
-    },
-    {
-      "id": "7a2ec62b37c2",
-      "title": "Teleological Theories of Mental Content",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/content-teleological/",
-      "published_at": "2026-12-11",
-      "read_time_min": 6,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mental"
-      ],
-      "takeaways": [
-        "On a representational theory of thought, this involves a representation of blossoms forming."
-      ]
-    },
-    {
-      "id": "cec0fa02bfd9",
-      "title": "The vindication of Ernst Mach?",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-      "published_at": "2026-12-11",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "Is physics meant to describe reality – or only what we observe?",
-        "His explosive quarrel with Max Planck may finally be settled"
-      ]
-    },
-    {
-      "id": "2fb62c2280e1",
-      "title": "Matrescence",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
-      "published_at": "2026-12-11",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche"
       ]
     }
   ]

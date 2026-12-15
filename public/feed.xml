@@ -5,14 +5,78 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-14T11:42:50Z</updated>
+  <updated>2026-12-15T17:45:41Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:23</id>
-    <title>Edition 23: Simone Weil</title>
+    <id>urn:aporia:edition:24</id>
+    <title>Edition 24: Simone Weil</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-14T11:42:50Z</updated>
-    <summary type="text">“Absolutely unmixed attention is prayer.” — Simone Weil, Gravity and Grace (trans. Crawford) ('Attention and Will' (1947)). Question: For two minutes, attend to one thing with nothing mixed in. What was the first thing that tried to mix in?</summary>
+    <updated>2026-12-15T17:45:41Z</updated>
+    <summary type="text">“The love of our neighbor in all its fullness simply means being able to say to him: 'What are you going through?'” — Simone Weil, Waiting for God (trans. Craufurd) ('Forms of the Implicit Love of God' (1950)). Question: Whom could you ask that question this week, and then stay quiet long enough to hear the answer?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:63608cc3ec64</id>
+    <title>Model Theory</title>
+    <link href="https://plato.stanford.edu/entries/model-theory/"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">Model theory began with the study of formal languages and their interpretations, and of the kinds of classification that a particular formal language can make. Mainstream model theory is now a sophisticated branch of mathematics (see the entry on first-order model theory).</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:346399ff6c26</id>
+    <title>Common Knowledge</title>
+    <link href="https://plato.stanford.edu/entries/common-knowledge/"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">A proposition (A) is mutual knowledge among a set of agents if each agent knows that (A). Mutual knowledge by itself implies nothing about what, if any, knowledge anyone attributes to anyone else. That the instructor will be late is mutual knowledge, but each student might think only she knows the instructor will be late.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:1c35cb81fea3</id>
+    <title>Structural limits</title>
+    <link href="https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">But predicting a protein’s shape is not the same as understanding why it folds</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:25817715dabd</id>
+    <title>I think about birds</title>
+    <link href="https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:b350104c14a6</id>
+    <title>Horseback spirituality</title>
+    <link href="https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">What Jazz, my sweet English cob, taught me about the joy of devotion</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:893fcf9b5c1d</id>
+    <title>AI &amp; the Demand for College Professors</title>
+    <link href="https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">For one thing, rampant AI use by students (licit or illicit) diminishes the signaling value of a college degree to prospective employers. Readers may recall that a dean at Boston University suggested replacing striking TAs with AI over two years ago . The article also pointed to legislation in neighboring New York State that the CUNY faculty union helped craft that aims to protect faculty jobs from AI.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2d1cb4206abf</id>
+    <title>Hilde Lindemann (1947-2026)</title>
+    <link href="https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died. Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy of the family, and philosophical issues regarding dementia. I started out working as a freelance copyeditor for several university presses, because that was work I could do with one hand while diapering my babies with the other.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:0673ce2024d5</id>
+    <title>New Digital Editions of Kant’s Writings</title>
+    <link href="https://dailynous.com/2026/12/14/new-digital-editions-of-kants-writings/"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">Kant Atlas is a new site containing searchable digital transcriptions of the Academy Edition of Kant’s works—28 volumes containing over 21,594 pages. Infantino had previously created digital editions of the works of Hegel and Schelling. One can also search for particular words and phrases to find out where they appear in the entire collection.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:07302b8b9b7f</id>
@@ -29,69 +93,5 @@
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Existentialism"/>
     <summary type="text">The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:7de13ccda55a</id>
-    <title>Are bedtime sounds actually helpful for getting to sleep?</title>
-    <link href="https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep"/>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:e42094e8fa50</id>
-    <title>A Tenured Trans Philosopher Resigns</title>
-    <link href="https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Marshall specializes in the history of modern philosophy and is the author of The Spiritual Automaton: Spinoza’s Science of the Mind (OUP), among other works. She writes : Since the pandemic, I had been teaching a good deal remotely, online, because Florida is so hostile to trans people. Since the White House added transgender activism to the terrorism watchlist in April, therefore, I have been concerned about being targeted.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:b928bf420ec8</id>
-    <title>Klugman Wins Sanders Early Modern Prize</title>
-    <link href="https://dailynous.com/2026/12/11/klugman-wins-sanders-early-modern-prize/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">The Marc Sanders Foundation has awarded its Prize in Early Modern Philosophy to Daniel Klugman , a doctoral student at Princeton University. How, then, does Leibniz distinguish an enthusiast from a possessor of divine faith? The prize is $5,000 and publication of the paper in Oxford Studies in Early Modern Philosophy .</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:9db291f05a00</id>
-    <title>Neo-Kantianism</title>
-    <link href="https://plato.stanford.edu/entries/neo-kantianism/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Neo-Kantianism was the dominant philosophical movement in Germany from roughly 1870 until the First World War.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:60a3ccd83659</id>
-    <title>Legal Probabilism</title>
-    <link href="https://plato.stanford.edu/entries/legal-probabilism/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">Legal probabilism is a research program that relies on probability theory to analyze, model and improve the evaluation of evidence and the process of decision-making in trial proceedings. While the expression &quot;legal probabilism&quot; seems to have been coined by Haack (2014), the underlying idea can be traced back to the early days of probability theory (see, for example, Bernoulli 1713). Another term that is sometimes encountered in the literature is &quot;trial by mathematics&quot; coined by Tribe (1971).</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:7a2ec62b37c2</id>
-    <title>Teleological Theories of Mental Content</title>
-    <link href="https://plato.stanford.edu/entries/content-teleological/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">On a representational theory of thought, this involves a representation of blossoms forming.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:cec0fa02bfd9</id>
-    <title>The vindication of Ernst Mach?</title>
-    <link href="https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:2fb62c2280e1</id>
-    <title>Matrescence</title>
-    <link href="https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self"/>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche</summary>
   </entry>
 </feed>
