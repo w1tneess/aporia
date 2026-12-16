@@ -5,14 +5,38 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-15T17:45:41Z</updated>
+  <updated>2026-12-16T10:39:52Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:24</id>
-    <title>Edition 24: Simone Weil</title>
+    <id>urn:aporia:edition:25</id>
+    <title>Edition 25: Simone Weil</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-15T17:45:41Z</updated>
-    <summary type="text">“The love of our neighbor in all its fullness simply means being able to say to him: 'What are you going through?'” — Simone Weil, Waiting for God (trans. Craufurd) ('Forms of the Implicit Love of God' (1950)). Question: Whom could you ask that question this week, and then stay quiet long enough to hear the answer?</summary>
+    <updated>2026-12-16T10:39:52Z</updated>
+    <summary type="text">“We do not obtain the most precious gifts by going in search of them but by waiting for them.” — Simone Weil, Waiting for God (trans. Craufurd) ('Reflections on the Right Use of School Studies' (1950)). Question: What insight have you been trying to force that might only arrive if you stopped grasping at it?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:00a23cdd01c6</id>
+    <title>Existentialism</title>
+    <link href="https://plato.stanford.edu/entries/existentialism/"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">As an intellectual movement that exploded on the scene in mid-twentieth-century France, &quot;existentialism&quot; is often viewed as a historically situated event that emerged against the backdrop of the Second World…</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:5aae7bb859a7</id>
+    <title>William of Champeaux</title>
+    <link href="https://plato.stanford.edu/entries/william-champeaux/"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:e56a7fd7e131</id>
+    <title>Jacques Maritain</title>
+    <link href="https://plato.stanford.edu/entries/maritain/"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">Jacques Maritain (1882 - 1973), French philosopher and political thinker, was one of the principal exponents of Thomism in the twentieth century and an influential interpreter of the thought of St Thomas…</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:63608cc3ec64</id>
@@ -69,29 +93,5 @@
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Ethics"/>
     <summary type="text">Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died. Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy of the family, and philosophical issues regarding dementia. I started out working as a freelance copyeditor for several university presses, because that was work I could do with one hand while diapering my babies with the other.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:0673ce2024d5</id>
-    <title>New Digital Editions of Kant’s Writings</title>
-    <link href="https://dailynous.com/2026/12/14/new-digital-editions-of-kants-writings/"/>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">Kant Atlas is a new site containing searchable digital transcriptions of the Academy Edition of Kant’s works—28 volumes containing over 21,594 pages. Infantino had previously created digital editions of the works of Hegel and Schelling. One can also search for particular words and phrases to find out where they appear in the entire collection.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:07302b8b9b7f</id>
-    <title>Do forests feel?</title>
-    <link href="https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious"/>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:37bf704156de</id>
-    <title>Liberal absolutism</title>
-    <link href="https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"/>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent</summary>
   </entry>
 </feed>

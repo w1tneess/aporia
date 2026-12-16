@@ -1,25 +1,75 @@
 {
-  "edition": 24,
-  "updated_at_utc": "2026-12-15T17:45:41Z",
-  "next_update_utc": "2026-12-16T00:00:00Z",
+  "edition": 25,
+  "updated_at_utc": "2026-12-16T10:39:52Z",
+  "next_update_utc": "2026-12-17T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 720,
-    "total_archived": 153,
+    "fetch_duration_ms": 564,
+    "total_archived": 156,
     "corpus_count": 47,
-    "new_entries": 8,
+    "new_entries": 3,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "weil-neighbor-suffering",
-    "quote": "The love of our neighbor in all its fullness simply means being able to say to him: 'What are you going through?'",
+    "id": "weil-waiting-gifts",
+    "quote": "We do not obtain the most precious gifts by going in search of them but by waiting for them.",
     "author": "Simone Weil",
     "work": "Waiting for God (trans. Craufurd)",
-    "reference": "'Forms of the Implicit Love of God' (1950)",
-    "branch": "Ethics",
-    "inquiry_prompt": "Whom could you ask that question this week, and then stay quiet long enough to hear the answer?"
+    "reference": "'Reflections on the Right Use of School Studies' (1950)",
+    "branch": "Epistemology",
+    "inquiry_prompt": "What insight have you been trying to force that might only arrive if you stopped grasping at it?"
   },
   "entries": [
+    {
+      "id": "00a23cdd01c6",
+      "title": "Existentialism",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/existentialism/",
+      "published_at": "2026-12-16",
+      "read_time_min": 6,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism",
+        "Existential",
+        "Death"
+      ],
+      "takeaways": [
+        "As an intellectual movement that exploded on the scene in mid-twentieth-century France, \"existentialism\" is often viewed as a historically situated event that emerged against the backdrop of the Second World…"
+      ]
+    },
+    {
+      "id": "5aae7bb859a7",
+      "title": "William of Champeaux",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/william-champeaux/",
+      "published_at": "2026-12-16",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology"
+      ],
+      "takeaways": [
+        "New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology."
+      ]
+    },
+    {
+      "id": "e56a7fd7e131",
+      "title": "Jacques Maritain",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/maritain/",
+      "published_at": "2026-12-16",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology"
+      ],
+      "takeaways": [
+        "Jacques Maritain (1882 - 1973), French philosopher and political thinker, was one of the principal exponents of Thomism in the twentieth century and an influential interpreter of the thought of St Thomas…"
+      ]
+    },
     {
       "id": "63608cc3ec64",
       "title": "Model Theory",
@@ -141,57 +191,6 @@
         "Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died.",
         "Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy of the family, and philosophical issues regarding dementia.",
         "I started out working as a freelance copyeditor for several university presses, because that was work I could do with one hand while diapering my babies with the other."
-      ]
-    },
-    {
-      "id": "0673ce2024d5",
-      "title": "New Digital Editions of Kant’s Writings",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/14/new-digital-editions-of-kants-writings/",
-      "published_at": "2026-12-14",
-      "read_time_min": 2,
-      "branch": "Language",
-      "tags": [
-        "Language",
-        "Word"
-      ],
-      "takeaways": [
-        "Kant Atlas is a new site containing searchable digital transcriptions of the Academy Edition of Kant’s works—28 volumes containing over 21,594 pages.",
-        "Infantino had previously created digital editions of the works of Hegel and Schelling.",
-        "One can also search for particular words and phrases to find out where they appear in the entire collection."
-      ]
-    },
-    {
-      "id": "07302b8b9b7f",
-      "title": "Do forests feel?",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
-      "published_at": "2026-12-14",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science"
-      ]
-    },
-    {
-      "id": "37bf704156de",
-      "title": "Liberal absolutism",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
-      "published_at": "2026-12-14",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent"
       ]
     }
   ]
