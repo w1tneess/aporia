@@ -1,25 +1,110 @@
 {
-  "edition": 25,
-  "updated_at_utc": "2026-12-16T10:39:52Z",
-  "next_update_utc": "2026-12-17T00:00:00Z",
+  "edition": 26,
+  "updated_at_utc": "2026-12-17T03:58:52Z",
+  "next_update_utc": "2026-12-18T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 564,
-    "total_archived": 156,
+    "fetch_duration_ms": 542,
+    "total_archived": 161,
     "corpus_count": 47,
-    "new_entries": 3,
+    "new_entries": 5,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "weil-waiting-gifts",
-    "quote": "We do not obtain the most precious gifts by going in search of them but by waiting for them.",
-    "author": "Simone Weil",
-    "work": "Waiting for God (trans. Craufurd)",
-    "reference": "'Reflections on the Right Use of School Studies' (1950)",
-    "branch": "Epistemology",
-    "inquiry_prompt": "What insight have you been trying to force that might only arrive if you stopped grasping at it?"
+    "id": "marcus-meditations-4.3",
+    "quote": "It is in thy power whenever thou shalt choose to retire into thyself.",
+    "author": "Marcus Aurelius",
+    "work": "Meditations (trans. Long)",
+    "reference": "Book 4.3 (c. 170–180 CE)",
+    "branch": "Ethics",
+    "inquiry_prompt": "What is the nearest retreat that requires no travel, and what stops you from entering it today?"
   },
   "entries": [
+    {
+      "id": "2388a6d6f5fa",
+      "title": "Teleological Arguments for God’s Existence",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/teleological-arguments/",
+      "published_at": "2026-12-17",
+      "read_time_min": 6,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Mind"
+      ],
+      "takeaways": [
+        "Some phenomena within nature exhibit such exquisiteness of structure, function or interconnectedness that many people have found it natural to see a deliberative and directive mind behind those phenomena.",
+        "Philosophically inclined thinkers have both historically and at present labored to shape the relevant intuition into a more formal, logically rigorous inference."
+      ]
+    },
+    {
+      "id": "4a292dfc06d9",
+      "title": "Plato’s ship of state",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+      "published_at": "2026-12-16",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar?"
+      ]
+    },
+    {
+      "id": "b1af8480302f",
+      "title": "Why catharsis isn’t the answer to anger",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "published_at": "2026-12-16",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach"
+      ]
+    },
+    {
+      "id": "98484984e7c5",
+      "title": "How to become dirtbag rich",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "published_at": "2026-12-16",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "Want to wake up excited for what you get to do, rather than have to do?"
+      ]
+    },
+    {
+      "id": "c249449930f6",
+      "title": "John Wallace (1938-2026)",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/16/john-wallace-1938-2026/",
+      "published_at": "2026-12-16",
+      "read_time_min": 2,
+      "branch": "Language",
+      "tags": [
+        "Language",
+        "Experience"
+      ],
+      "takeaways": [
+        "Professor Wallace worked in philosophy of language and philosophy of education.",
+        "This led him to the democratic education tradition—the Danish folk high schools, Myles Horton and the Highlander Folk School, and Paulo Freire.",
+        "This work has taken shape in University courses, including Philosophy Camp, and in community education projects, including the Jane Addams School for Democracy in St."
+      ]
+    },
     {
       "id": "00a23cdd01c6",
       "title": "Existentialism",
@@ -105,92 +190,6 @@
         "A proposition (A) is mutual knowledge among a set of agents if each agent knows that (A).",
         "Mutual knowledge by itself implies nothing about what, if any, knowledge anyone attributes to anyone else.",
         "That the instructor will be late is mutual knowledge, but each student might think only she knows the instructor will be late."
-      ]
-    },
-    {
-      "id": "1c35cb81fea3",
-      "title": "Structural limits",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-      "published_at": "2026-12-15",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "But predicting a protein’s shape is not the same as understanding why it folds"
-      ]
-    },
-    {
-      "id": "25817715dabd",
-      "title": "I think about birds",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
-      "published_at": "2026-12-15",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche"
-      ]
-    },
-    {
-      "id": "b350104c14a6",
-      "title": "Horseback spirituality",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
-      "published_at": "2026-12-15",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "What Jazz, my sweet English cob, taught me about the joy of devotion"
-      ]
-    },
-    {
-      "id": "893fcf9b5c1d",
-      "title": "AI & the Demand for College Professors",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/",
-      "published_at": "2026-12-15",
-      "read_time_min": 3,
-      "branch": "Language",
-      "tags": [
-        "Language",
-        "Responsibility",
-        "Evidence"
-      ],
-      "takeaways": [
-        "For one thing, rampant AI use by students (licit or illicit) diminishes the signaling value of a college degree to prospective employers.",
-        "Readers may recall that a dean at Boston University suggested replacing striking TAs with AI over two years ago .",
-        "The article also pointed to legislation in neighboring New York State that the CUNY faculty union helped craft that aims to protect faculty jobs from AI."
-      ]
-    },
-    {
-      "id": "2d1cb4206abf",
-      "title": "Hilde Lindemann (1947-2026)",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/",
-      "published_at": "2026-12-14",
-      "read_time_min": 2,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics"
-      ],
-      "takeaways": [
-        "Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died.",
-        "Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy of the family, and philosophical issues regarding dementia.",
-        "I started out working as a freelance copyeditor for several university presses, because that was work I could do with one hand while diapering my babies with the other."
       ]
     }
   ]

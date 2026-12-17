@@ -5,14 +5,54 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-16T10:39:52Z</updated>
+  <updated>2026-12-17T03:58:52Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:25</id>
-    <title>Edition 25: Simone Weil</title>
+    <id>urn:aporia:edition:26</id>
+    <title>Edition 26: Marcus Aurelius</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-16T10:39:52Z</updated>
-    <summary type="text">“We do not obtain the most precious gifts by going in search of them but by waiting for them.” — Simone Weil, Waiting for God (trans. Craufurd) ('Reflections on the Right Use of School Studies' (1950)). Question: What insight have you been trying to force that might only arrive if you stopped grasping at it?</summary>
+    <updated>2026-12-17T03:58:52Z</updated>
+    <summary type="text">“It is in thy power whenever thou shalt choose to retire into thyself.” — Marcus Aurelius, Meditations (trans. Long) (Book 4.3 (c. 170–180 CE)). Question: What is the nearest retreat that requires no travel, and what stops you from entering it today?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2388a6d6f5fa</id>
+    <title>Teleological Arguments for God’s Existence</title>
+    <link href="https://plato.stanford.edu/entries/teleological-arguments/"/>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Some phenomena within nature exhibit such exquisiteness of structure, function or interconnectedness that many people have found it natural to see a deliberative and directive mind behind those phenomena. Philosophically inclined thinkers have both historically and at present labored to shape the relevant intuition into a more formal, logically rigorous inference.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:4a292dfc06d9</id>
+    <title>Plato’s ship of state</title>
+    <link href="https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:b1af8480302f</id>
+    <title>Why catharsis isn’t the answer to anger</title>
+    <link href="https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:98484984e7c5</id>
+    <title>How to become dirtbag rich</title>
+    <link href="https://psyche.co/guides/how-to-become-dirtbag-rich"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Want to wake up excited for what you get to do, rather than have to do?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:c249449930f6</id>
+    <title>John Wallace (1938-2026)</title>
+    <link href="https://dailynous.com/2026/12/16/john-wallace-1938-2026/"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Language"/>
+    <summary type="text">Professor Wallace worked in philosophy of language and philosophy of education. This led him to the democratic education tradition—the Danish folk high schools, Myles Horton and the Highlander Folk School, and Paulo Freire. This work has taken shape in University courses, including Philosophy Camp, and in community education projects, including the Jane Addams School for Democracy in St.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:00a23cdd01c6</id>
@@ -53,45 +93,5 @@
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="Epistemology"/>
     <summary type="text">A proposition (A) is mutual knowledge among a set of agents if each agent knows that (A). Mutual knowledge by itself implies nothing about what, if any, knowledge anyone attributes to anyone else. That the instructor will be late is mutual knowledge, but each student might think only she knows the instructor will be late.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:1c35cb81fea3</id>
-    <title>Structural limits</title>
-    <link href="https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"/>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">But predicting a protein’s shape is not the same as understanding why it folds</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:25817715dabd</id>
-    <title>I think about birds</title>
-    <link href="https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love"/>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:b350104c14a6</id>
-    <title>Horseback spirituality</title>
-    <link href="https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality"/>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">What Jazz, my sweet English cob, taught me about the joy of devotion</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:893fcf9b5c1d</id>
-    <title>AI &amp; the Demand for College Professors</title>
-    <link href="https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/"/>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">For one thing, rampant AI use by students (licit or illicit) diminishes the signaling value of a college degree to prospective employers. Readers may recall that a dean at Boston University suggested replacing striking TAs with AI over two years ago . The article also pointed to legislation in neighboring New York State that the CUNY faculty union helped craft that aims to protect faculty jobs from AI.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:2d1cb4206abf</id>
-    <title>Hilde Lindemann (1947-2026)</title>
-    <link href="https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/"/>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died. Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy of the family, and philosophical issues regarding dementia. I started out working as a freelance copyeditor for several university presses, because that was work I could do with one hand while diapering my babies with the other.</summary>
   </entry>
 </feed>
