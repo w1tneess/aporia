@@ -1,25 +1,95 @@
 {
-  "edition": 26,
-  "updated_at_utc": "2026-12-17T03:58:52Z",
-  "next_update_utc": "2026-12-18T00:00:00Z",
+  "edition": 27,
+  "updated_at_utc": "2026-12-18T03:20:46Z",
+  "next_update_utc": "2026-12-19T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 542,
-    "total_archived": 161,
+    "fetch_duration_ms": 620,
+    "total_archived": 165,
     "corpus_count": 47,
-    "new_entries": 5,
+    "new_entries": 4,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "marcus-meditations-4.3",
-    "quote": "It is in thy power whenever thou shalt choose to retire into thyself.",
+    "id": "marcus-meditations-4.7",
+    "quote": "Take away thy opinion, and then there is taken away the complaint, 'I have been harmed.' Take away the complaint, 'I have been harmed,' and the harm is taken away.",
     "author": "Marcus Aurelius",
     "work": "Meditations (trans. Long)",
-    "reference": "Book 4.3 (c. 170–180 CE)",
+    "reference": "Book 4.7 (c. 170–180 CE)",
     "branch": "Ethics",
-    "inquiry_prompt": "What is the nearest retreat that requires no travel, and what stops you from entering it today?"
+    "inquiry_prompt": "Recall a recent injury. Which part was the event, and which part was your account of the event?"
   },
   "entries": [
+    {
+      "id": "f3f891511cc4",
+      "title": "The search for dark matter",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "published_at": "2026-12-17",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is"
+      ]
+    },
+    {
+      "id": "e2ec8376acfd",
+      "title": "The afterlife of certainty",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "published_at": "2026-12-17",
+      "read_time_min": 2,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Certainty"
+      ],
+      "takeaways": [
+        "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft."
+      ]
+    },
+    {
+      "id": "6b7210c08c38",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "published_at": "2026-12-17",
+      "read_time_min": 2,
+      "branch": "Language",
+      "tags": [
+        "Language",
+        "Meaning"
+      ],
+      "takeaways": [
+        "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled"
+      ]
+    },
+    {
+      "id": "dd5004d2cb86",
+      "title": "APA Announces Fall 2026 Prize Winners",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/",
+      "published_at": "2026-12-17",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Ethics",
+        "Evidence"
+      ],
+      "takeaways": [
+        "Awarded to the author of the best unpublished, English-language, philosophical essay in Latin American thought.",
+        "Winning submissions will call public attention, either directly or indirectly, to the value of philosophical thinking.",
+        "Awarded in recognition of service to philosophy and philosophers, broadly construed.) Ann Garry (California State University, Los Angeles) 2026 Routledge, Taylor & Francis Prize ($1000 each."
+      ]
+    },
     {
       "id": "2388a6d6f5fa",
       "title": "Teleological Arguments for God’s Existence",
@@ -121,75 +191,6 @@
       ],
       "takeaways": [
         "As an intellectual movement that exploded on the scene in mid-twentieth-century France, \"existentialism\" is often viewed as a historically situated event that emerged against the backdrop of the Second World…"
-      ]
-    },
-    {
-      "id": "5aae7bb859a7",
-      "title": "William of Champeaux",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/william-champeaux/",
-      "published_at": "2026-12-16",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology"
-      ],
-      "takeaways": [
-        "New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology."
-      ]
-    },
-    {
-      "id": "e56a7fd7e131",
-      "title": "Jacques Maritain",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/maritain/",
-      "published_at": "2026-12-16",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology"
-      ],
-      "takeaways": [
-        "Jacques Maritain (1882 - 1973), French philosopher and political thinker, was one of the principal exponents of Thomism in the twentieth century and an influential interpreter of the thought of St Thomas…"
-      ]
-    },
-    {
-      "id": "63608cc3ec64",
-      "title": "Model Theory",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/model-theory/",
-      "published_at": "2026-12-15",
-      "read_time_min": 6,
-      "branch": "Language",
-      "tags": [
-        "Language"
-      ],
-      "takeaways": [
-        "Model theory began with the study of formal languages and their interpretations, and of the kinds of classification that a particular formal language can make.",
-        "Mainstream model theory is now a sophisticated branch of mathematics (see the entry on first-order model theory)."
-      ]
-    },
-    {
-      "id": "346399ff6c26",
-      "title": "Common Knowledge",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/common-knowledge/",
-      "published_at": "2026-12-15",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Knowledge",
-        "Proposition"
-      ],
-      "takeaways": [
-        "A proposition (A) is mutual knowledge among a set of agents if each agent knows that (A).",
-        "Mutual knowledge by itself implies nothing about what, if any, knowledge anyone attributes to anyone else.",
-        "That the instructor will be late is mutual knowledge, but each student might think only she knows the instructor will be late."
       ]
     }
   ]
