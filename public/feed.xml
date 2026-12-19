@@ -5,14 +5,54 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-18T03:20:46Z</updated>
+  <updated>2026-12-19T03:14:41Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:27</id>
-    <title>Edition 27: Marcus Aurelius</title>
+    <id>urn:aporia:edition:28</id>
+    <title>Edition 28: Marcus Aurelius</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-18T03:20:46Z</updated>
-    <summary type="text">“Take away thy opinion, and then there is taken away the complaint, 'I have been harmed.' Take away the complaint, 'I have been harmed,' and the harm is taken away.” — Marcus Aurelius, Meditations (trans. Long) (Book 4.7 (c. 170–180 CE)). Question: Recall a recent injury. Which part was the event, and which part was your account of the event?</summary>
+    <updated>2026-12-19T03:14:41Z</updated>
+    <summary type="text">“No longer talk at all about the kind of man that a good man ought to be, but be such.” — Marcus Aurelius, Meditations (trans. Long) (Book 10.16 (c. 170–180 CE)). Question: Where are you still discussing a virtue instead of practicing it in the next hour?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:0326f0e97c92</id>
+    <title>The School of Ibn ʿArabi</title>
+    <link href="https://plato.stanford.edu/entries/ibn-arabi-school/"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">The Andalusian mystical philosopher Muhyi al-Din Ibn 'Arabi (d. 1240) is one of the most influential figures in the post-formative period of Islamic intellectual history (c. thirteenth century CE onwards)… Though his thought has been deeply controversial (Knysh 1999),…</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:8bf07daa0ac0</id>
+    <title>Doulas at the threshold</title>
+    <link href="https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">I’m a doula, and I’ve learned that each side sees only half the risk</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:9b9a2587e24e</id>
+    <title>The happiest people in the world?</title>
+    <link href="https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">The famous ranking rests on a single survey question – ask another one, and a very different country comes out on top - Video by Howtown Watch on Psyche</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:47bf8378644e</id>
+    <title>Notes on lucidity</title>
+    <link href="https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">After learning to lucid dream, my consciousness stretched into sleep.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2e73bae9bfb6</id>
+    <title>Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers</title>
+    <link href="https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/"/>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">As an AI tool cannot take accountability or responsibility for its contributions, it may not therefore be listed as an author or co-author. The editors reserve the right to choose not to move forward with a manuscript, should its utilization of AI be too extensive. We recognize that these tools are rapidly evolving, and our position on AI-generated text or images in papers may change over time.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:f3f891511cc4</id>
@@ -53,45 +93,5 @@
     <updated>2026-12-17T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">Some phenomena within nature exhibit such exquisiteness of structure, function or interconnectedness that many people have found it natural to see a deliberative and directive mind behind those phenomena. Philosophically inclined thinkers have both historically and at present labored to shape the relevant intuition into a more formal, logically rigorous inference.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:4a292dfc06d9</id>
-    <title>Plato’s ship of state</title>
-    <link href="https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar?</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:b1af8480302f</id>
-    <title>Why catharsis isn’t the answer to anger</title>
-    <link href="https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:98484984e7c5</id>
-    <title>How to become dirtbag rich</title>
-    <link href="https://psyche.co/guides/how-to-become-dirtbag-rich"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Want to wake up excited for what you get to do, rather than have to do?</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:c249449930f6</id>
-    <title>John Wallace (1938-2026)</title>
-    <link href="https://dailynous.com/2026/12/16/john-wallace-1938-2026/"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="Language"/>
-    <summary type="text">Professor Wallace worked in philosophy of language and philosophy of education. This led him to the democratic education tradition—the Danish folk high schools, Myles Horton and the Highlander Folk School, and Paulo Freire. This work has taken shape in University courses, including Philosophy Camp, and in community education projects, including the Jane Addams School for Democracy in St.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:00a23cdd01c6</id>
-    <title>Existentialism</title>
-    <link href="https://plato.stanford.edu/entries/existentialism/"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">As an intellectual movement that exploded on the scene in mid-twentieth-century France, &quot;existentialism&quot; is often viewed as a historically situated event that emerged against the backdrop of the Second World…</summary>
   </entry>
 </feed>
