@@ -5,14 +5,22 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-19T03:14:41Z</updated>
+  <updated>2026-12-20T02:56:46Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:28</id>
-    <title>Edition 28: Marcus Aurelius</title>
+    <id>urn:aporia:edition:29</id>
+    <title>Edition 29: Epictetus</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-19T03:14:41Z</updated>
-    <summary type="text">“No longer talk at all about the kind of man that a good man ought to be, but be such.” — Marcus Aurelius, Meditations (trans. Long) (Book 10.16 (c. 170–180 CE)). Question: Where are you still discussing a virtue instead of practicing it in the next hour?</summary>
+    <updated>2026-12-20T02:56:46Z</updated>
+    <summary type="text">“Of things some are in our power, and others are not.” — Epictetus, Enchiridion (trans. Long) (§1 (c. 125 CE)). Question: Sort what is worrying you into two lists. How much energy is currently spent on the list you cannot change?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:732972e8497f</id>
+    <title>18th Century British Aesthetics</title>
+    <link href="https://plato.stanford.edu/entries/aesthetics-18th-british/"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">18th-century British aesthetics addressed itself to a variety of questions: What is taste? What is the relation between the beauty of nature and that of artistic representation? What is the nature of the sublime and ought it be ranked with the beautiful?</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:0326f0e97c92</id>
@@ -85,13 +93,5 @@
     <updated>2026-12-17T00:00:00Z</updated>
     <category term="Epistemology"/>
     <summary type="text">Awarded to the author of the best unpublished, English-language, philosophical essay in Latin American thought. Winning submissions will call public attention, either directly or indirectly, to the value of philosophical thinking. Awarded in recognition of service to philosophy and philosophers, broadly construed.) Ann Garry (California State University, Los Angeles) 2026 Routledge, Taylor &amp; Francis Prize ($1000 each.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:2388a6d6f5fa</id>
-    <title>Teleological Arguments for God’s Existence</title>
-    <link href="https://plato.stanford.edu/entries/teleological-arguments/"/>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Some phenomena within nature exhibit such exquisiteness of structure, function or interconnectedness that many people have found it natural to see a deliberative and directive mind behind those phenomena. Philosophically inclined thinkers have both historically and at present labored to shape the relevant intuition into a more formal, logically rigorous inference.</summary>
   </entry>
 </feed>

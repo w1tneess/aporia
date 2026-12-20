@@ -1,25 +1,43 @@
 {
-  "edition": 28,
-  "updated_at_utc": "2026-12-19T03:14:41Z",
-  "next_update_utc": "2026-12-20T00:00:00Z",
+  "edition": 29,
+  "updated_at_utc": "2026-12-20T02:56:46Z",
+  "next_update_utc": "2026-12-21T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 511,
-    "total_archived": 170,
+    "fetch_duration_ms": 555,
+    "total_archived": 171,
     "corpus_count": 47,
-    "new_entries": 5,
+    "new_entries": 1,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "marcus-meditations-10.16",
-    "quote": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
-    "author": "Marcus Aurelius",
-    "work": "Meditations (trans. Long)",
-    "reference": "Book 10.16 (c. 170–180 CE)",
+    "id": "epictetus-enchiridion-1",
+    "quote": "Of things some are in our power, and others are not.",
+    "author": "Epictetus",
+    "work": "Enchiridion (trans. Long)",
+    "reference": "§1 (c. 125 CE)",
     "branch": "Ethics",
-    "inquiry_prompt": "Where are you still discussing a virtue instead of practicing it in the next hour?"
+    "inquiry_prompt": "Sort what is worrying you into two lists. How much energy is currently spent on the list you cannot change?"
   },
   "entries": [
+    {
+      "id": "732972e8497f",
+      "title": "18th Century British Aesthetics",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/aesthetics-18th-british/",
+      "published_at": "2026-12-20",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology"
+      ],
+      "takeaways": [
+        "18th-century British aesthetics addressed itself to a variety of questions: What is taste?",
+        "What is the relation between the beauty of nature and that of artistic representation?",
+        "What is the nature of the sublime and ought it be ranked with the beautiful?"
+      ]
+    },
     {
       "id": "0326f0e97c92",
       "title": "The School of Ibn ʿArabi",
@@ -173,24 +191,6 @@
         "Awarded to the author of the best unpublished, English-language, philosophical essay in Latin American thought.",
         "Winning submissions will call public attention, either directly or indirectly, to the value of philosophical thinking.",
         "Awarded in recognition of service to philosophy and philosophers, broadly construed.) Ann Garry (California State University, Los Angeles) 2026 Routledge, Taylor & Francis Prize ($1000 each."
-      ]
-    },
-    {
-      "id": "2388a6d6f5fa",
-      "title": "Teleological Arguments for God’s Existence",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/teleological-arguments/",
-      "published_at": "2026-12-17",
-      "read_time_min": 6,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mind"
-      ],
-      "takeaways": [
-        "Some phenomena within nature exhibit such exquisiteness of structure, function or interconnectedness that many people have found it natural to see a deliberative and directive mind behind those phenomena.",
-        "Philosophically inclined thinkers have both historically and at present labored to shape the relevant intuition into a more formal, logically rigorous inference."
       ]
     }
   ]
