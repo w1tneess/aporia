@@ -1,25 +1,41 @@
 {
-  "edition": 29,
-  "updated_at_utc": "2026-12-20T02:56:46Z",
-  "next_update_utc": "2026-12-21T00:00:00Z",
+  "edition": 30,
+  "updated_at_utc": "2026-12-21T03:16:55Z",
+  "next_update_utc": "2026-12-22T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 555,
-    "total_archived": 171,
+    "fetch_duration_ms": 541,
+    "total_archived": 172,
     "corpus_count": 47,
     "new_entries": 1,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "epictetus-enchiridion-1",
-    "quote": "Of things some are in our power, and others are not.",
+    "id": "epictetus-enchiridion-5",
+    "quote": "Men are disturbed, not by the things which happen, but by the opinions about the things.",
     "author": "Epictetus",
     "work": "Enchiridion (trans. Long)",
-    "reference": "§1 (c. 125 CE)",
-    "branch": "Ethics",
-    "inquiry_prompt": "Sort what is worrying you into two lists. How much energy is currently spent on the list you cannot change?"
+    "reference": "§5 (c. 125 CE)",
+    "branch": "Epistemology",
+    "inquiry_prompt": "What exact opinion sits underneath the last strong emotion you felt, and is it actually true?"
   },
   "entries": [
+    {
+      "id": "7623461f4ab5",
+      "title": "Isaac Polqar",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/polqar/",
+      "published_at": "2026-12-20",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology"
+      ],
+      "takeaways": [
+        "Isaac (Yitzḥak) Polqar was a Jewish Averroist who was active in northern Spain from the second half of the thirteenth century and the first half of the fourteenth century."
+      ]
+    },
     {
       "id": "732972e8497f",
       "title": "18th Century British Aesthetics",
@@ -171,26 +187,6 @@
       ],
       "takeaways": [
         "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled"
-      ]
-    },
-    {
-      "id": "dd5004d2cb86",
-      "title": "APA Announces Fall 2026 Prize Winners",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/",
-      "published_at": "2026-12-17",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Ethics",
-        "Evidence"
-      ],
-      "takeaways": [
-        "Awarded to the author of the best unpublished, English-language, philosophical essay in Latin American thought.",
-        "Winning submissions will call public attention, either directly or indirectly, to the value of philosophical thinking.",
-        "Awarded in recognition of service to philosophy and philosophers, broadly construed.) Ann Garry (California State University, Los Angeles) 2026 Routledge, Taylor & Francis Prize ($1000 each."
       ]
     }
   ]

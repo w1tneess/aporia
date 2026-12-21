@@ -5,14 +5,22 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-20T02:56:46Z</updated>
+  <updated>2026-12-21T03:16:55Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:29</id>
-    <title>Edition 29: Epictetus</title>
+    <id>urn:aporia:edition:30</id>
+    <title>Edition 30: Epictetus</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-20T02:56:46Z</updated>
-    <summary type="text">“Of things some are in our power, and others are not.” — Epictetus, Enchiridion (trans. Long) (§1 (c. 125 CE)). Question: Sort what is worrying you into two lists. How much energy is currently spent on the list you cannot change?</summary>
+    <updated>2026-12-21T03:16:55Z</updated>
+    <summary type="text">“Men are disturbed, not by the things which happen, but by the opinions about the things.” — Epictetus, Enchiridion (trans. Long) (§5 (c. 125 CE)). Question: What exact opinion sits underneath the last strong emotion you felt, and is it actually true?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:7623461f4ab5</id>
+    <title>Isaac Polqar</title>
+    <link href="https://plato.stanford.edu/entries/polqar/"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">Isaac (Yitzḥak) Polqar was a Jewish Averroist who was active in northern Spain from the second half of the thirteenth century and the first half of the fourteenth century.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:732972e8497f</id>
@@ -85,13 +93,5 @@
     <updated>2026-12-17T00:00:00Z</updated>
     <category term="Language"/>
     <summary type="text">When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:dd5004d2cb86</id>
-    <title>APA Announces Fall 2026 Prize Winners</title>
-    <link href="https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/"/>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">Awarded to the author of the best unpublished, English-language, philosophical essay in Latin American thought. Winning submissions will call public attention, either directly or indirectly, to the value of philosophical thinking. Awarded in recognition of service to philosophy and philosophers, broadly construed.) Ann Garry (California State University, Los Angeles) 2026 Routledge, Taylor &amp; Francis Prize ($1000 each.</summary>
   </entry>
 </feed>
