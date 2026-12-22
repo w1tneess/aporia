@@ -1,25 +1,131 @@
 {
-  "edition": 30,
-  "updated_at_utc": "2026-12-21T03:16:55Z",
-  "next_update_utc": "2026-12-22T00:00:00Z",
+  "edition": 31,
+  "updated_at_utc": "2026-12-22T04:56:41Z",
+  "next_update_utc": "2026-12-23T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 541,
-    "total_archived": 172,
+    "fetch_duration_ms": 511,
+    "total_archived": 178,
     "corpus_count": 47,
-    "new_entries": 1,
+    "new_entries": 6,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "epictetus-enchiridion-5",
-    "quote": "Men are disturbed, not by the things which happen, but by the opinions about the things.",
-    "author": "Epictetus",
-    "work": "Enchiridion (trans. Long)",
-    "reference": "§5 (c. 125 CE)",
-    "branch": "Epistemology",
-    "inquiry_prompt": "What exact opinion sits underneath the last strong emotion you felt, and is it actually true?"
+    "id": "plato-apology-38a",
+    "quote": "The unexamined life is not worth living.",
+    "author": "Plato",
+    "work": "Apology (trans. Jowett)",
+    "reference": "38a (c. 399 BCE)",
+    "branch": "Existentialism",
+    "inquiry_prompt": "Which part of your life have you never examined, only inherited?"
   },
   "entries": [
+    {
+      "id": "6f1cf62bfa8f",
+      "title": "Lost and found",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar"
+      ]
+    },
+    {
+      "id": "284d6bc66fe0",
+      "title": "The hominin in the mirror",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Good"
+      ],
+      "takeaways": [
+        "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’"
+      ]
+    },
+    {
+      "id": "3dfe44f18e30",
+      "title": "Afterimages",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives"
+      ]
+    },
+    {
+      "id": "4576d3403146",
+      "title": "Still attached",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "I’d long mistaken volatility for connection.",
+        "My late husband Ronz showed me a safer way to love"
+      ]
+    },
+    {
+      "id": "e1938882a801",
+      "title": "AI Generation vs. AI Detection in Philosophical Writing: an Update",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update/",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Moral",
+        "Good"
+      ],
+      "takeaways": [
+        "The other shared her experience testing out the philosophy writing abilities of a new AI model.",
+        "I had Astra 6.3 light write a roughly 800 word essay developing a pet peeve I have about a subtopic in moral philosophy.",
+        "I said, “That’s good, but can you humanize that text in a way that makes it read less like an AI wrote it?” I then copied the result into Pangram."
+      ]
+    },
+    {
+      "id": "3cc32a42ef44",
+      "title": "Stanley on Philosophy Today",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
+      "published_at": "2026-12-21",
+      "read_time_min": 3,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Mind",
+        "Good"
+      ],
+      "takeaways": [
+        "Towards the end of it, he gives a rundown of what could be characterized as his view of the good, the bad, and the ugly in philosophy today.",
+        "The good: One exciting thing about philosophy today is the robust presence of analytically trained philosophers among major international public intellectuals.",
+        "There have been analytically trained public intellectuals in the last two decades—Michael Lynch for example comes to mind, and of course Elizabeth Anderson (one of my models)."
+      ]
+    },
     {
       "id": "7623461f4ab5",
       "title": "Isaac Polqar",
@@ -85,108 +191,6 @@
       ],
       "takeaways": [
         "I’m a doula, and I’ve learned that each side sees only half the risk"
-      ]
-    },
-    {
-      "id": "9b9a2587e24e",
-      "title": "The happiest people in the world?",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask",
-      "published_at": "2026-12-18",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "The famous ranking rests on a single survey question – ask another one, and a very different country comes out on top - Video by Howtown Watch on Psyche"
-      ]
-    },
-    {
-      "id": "47bf8378644e",
-      "title": "Notes on lucidity",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
-      "published_at": "2026-12-18",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "After learning to lucid dream, my consciousness stretched into sleep."
-      ]
-    },
-    {
-      "id": "2e73bae9bfb6",
-      "title": "Philosophers’ Imprint Adopts Ethical Guidelines for Authors and Reviewers",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/18/philosophers-imprint-adopts-ethical-guidelines-for-authors-and-reviewers/",
-      "published_at": "2026-12-18",
-      "read_time_min": 2,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Responsibility",
-        "Meaning"
-      ],
-      "takeaways": [
-        "As an AI tool cannot take accountability or responsibility for its contributions, it may not therefore be listed as an author or co-author.",
-        "The editors reserve the right to choose not to move forward with a manuscript, should its utilization of AI be too extensive.",
-        "We recognize that these tools are rapidly evolving, and our position on AI-generated text or images in papers may change over time."
-      ]
-    },
-    {
-      "id": "f3f891511cc4",
-      "title": "The search for dark matter",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
-      "published_at": "2026-12-17",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is"
-      ]
-    },
-    {
-      "id": "e2ec8376acfd",
-      "title": "The afterlife of certainty",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
-      "published_at": "2026-12-17",
-      "read_time_min": 2,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Certainty"
-      ],
-      "takeaways": [
-        "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft."
-      ]
-    },
-    {
-      "id": "6b7210c08c38",
-      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
-      "published_at": "2026-12-17",
-      "read_time_min": 2,
-      "branch": "Language",
-      "tags": [
-        "Language",
-        "Meaning"
-      ],
-      "takeaways": [
-        "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled"
       ]
     }
   ]

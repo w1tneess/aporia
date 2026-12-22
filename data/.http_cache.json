@@ -4,14 +4,12 @@
     "last_modified": "Sun, 20 Dec 2026 04:01:29 GMT"
   },
   "https://iep.utm.edu/feed/": {
-    "etag": "\"bbb4d75b128dbfd3cd65f0f575b2ebb8-gzip\"",
-    "last_modified": "Sun, 20 Dec 2026 19:46:41 GMT"
+    "etag": "\"70e94f3880ff210ef7f9a34e6155588b-gzip\"",
+    "last_modified": "Mon, 21 Dec 2026 19:33:45 GMT"
   },
-  "https://aeon.co/feed.rss": {
-    "etag": "W/\"0b1cafd8c80a1b71b0c2042f09c7556a\""
-  },
+  "https://aeon.co/feed.rss": {},
   "https://psyche.co/feed": {},
   "https://dailynous.com/feed/": {
-    "etag": "\"0fb8d68150c3856e49333901ade0be30-gzip\""
+    "etag": "\"1fca651ab6819aaee7458a430a0b2fe0-gzip\""
   }
 }
