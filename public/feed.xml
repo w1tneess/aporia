@@ -5,14 +5,62 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-22T04:56:41Z</updated>
+  <updated>2026-12-23T04:08:58Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:31</id>
-    <title>Edition 31: Plato</title>
+    <id>urn:aporia:edition:32</id>
+    <title>Edition 32: Socrates, in Plato</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-22T04:56:41Z</updated>
-    <summary type="text">“The unexamined life is not worth living.” — Plato, Apology (trans. Jowett) (38a (c. 399 BCE)). Question: Which part of your life have you never examined, only inherited?</summary>
+    <updated>2026-12-23T04:08:58Z</updated>
+    <summary type="text">“What I do not know I do not think I know either.” — Socrates, in Plato, Apology (trans. Fowler) (21d (c. 399 BCE)). Question: State something you are certain of. Now list what you would have to know in order to be entitled to that certainty.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2265c46012bf</id>
+    <title>Civil Disobedience</title>
+    <link href="https://plato.stanford.edu/entries/civil-disobedience/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">But what, if anything, do these acts and countless others, which we refer to as civil disobedience, have in common?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:342042e67af6</id>
+    <title>Mapping our dynamic minds</title>
+    <link href="https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:9eb2fe216831</id>
+    <title>Grinding is making you worse</title>
+    <link href="https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:92249cc23ccb</id>
+    <title>There is a transformative power in learning how to pause</title>
+    <link href="https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:acc563eb7413</id>
+    <title>Alvin Plantinga (1932-2026)</title>
+    <link href="https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">Earlier, he was a professor for nearly 20 years at Calvin College, and before that, he spent five years at Wayne State University. After retiring from Notre Dame, he returned to Calvin College, taking up the William Harry Jellema Chair in philosophy. In a public Facebook post, Alvin Plantinga’s daughter, Jane Plantinga Pauw, shared an obituary for him.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2d413d2792dd</id>
+    <title>Two Philosophers In Inaugural Class of Humboldt Research Professors</title>
+    <link href="https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">The Alexander von Humboldt Foundation has established a new research award, the Humboldt Research Professorship, and announced its inaugural class of 24 professors. Humboldt Research Professors receive funding over five years of €1.5 million (for theory-based research) or €3 million (for experimental research). Among the new Humboldt Research Professors are two philosophers: Peter J.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:6f1cf62bfa8f</id>
@@ -45,53 +93,5 @@
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:e1938882a801</id>
-    <title>AI Generation vs. AI Detection in Philosophical Writing: an Update</title>
-    <link href="https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update/"/>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">The other shared her experience testing out the philosophy writing abilities of a new AI model. I had Astra 6.3 light write a roughly 800 word essay developing a pet peeve I have about a subtopic in moral philosophy. I said, “That’s good, but can you humanize that text in a way that makes it read less like an AI wrote it?” I then copied the result into Pangram.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:3cc32a42ef44</id>
-    <title>Stanley on Philosophy Today</title>
-    <link href="https://dailynous.com/2026/12/21/stanley-on-philosophy-today/"/>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Towards the end of it, he gives a rundown of what could be characterized as his view of the good, the bad, and the ugly in philosophy today. The good: One exciting thing about philosophy today is the robust presence of analytically trained philosophers among major international public intellectuals. There have been analytically trained public intellectuals in the last two decades—Michael Lynch for example comes to mind, and of course Elizabeth Anderson (one of my models).</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:7623461f4ab5</id>
-    <title>Isaac Polqar</title>
-    <link href="https://plato.stanford.edu/entries/polqar/"/>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">Isaac (Yitzḥak) Polqar was a Jewish Averroist who was active in northern Spain from the second half of the thirteenth century and the first half of the fourteenth century.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:732972e8497f</id>
-    <title>18th Century British Aesthetics</title>
-    <link href="https://plato.stanford.edu/entries/aesthetics-18th-british/"/>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">18th-century British aesthetics addressed itself to a variety of questions: What is taste? What is the relation between the beauty of nature and that of artistic representation? What is the nature of the sublime and ought it be ranked with the beautiful?</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:0326f0e97c92</id>
-    <title>The School of Ibn ʿArabi</title>
-    <link href="https://plato.stanford.edu/entries/ibn-arabi-school/"/>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">The Andalusian mystical philosopher Muhyi al-Din Ibn 'Arabi (d. 1240) is one of the most influential figures in the post-formative period of Islamic intellectual history (c. thirteenth century CE onwards)… Though his thought has been deeply controversial (Knysh 1999),…</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:8bf07daa0ac0</id>
-    <title>Doulas at the threshold</title>
-    <link href="https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"/>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">I’m a doula, and I’ve learned that each side sees only half the risk</summary>
   </entry>
 </feed>
