@@ -1,25 +1,133 @@
 {
-  "edition": 32,
-  "updated_at_utc": "2026-12-23T04:08:58Z",
-  "next_update_utc": "2026-12-24T00:00:00Z",
+  "edition": 33,
+  "updated_at_utc": "2026-12-24T04:16:03Z",
+  "next_update_utc": "2026-12-25T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 520,
-    "total_archived": 184,
+    "fetch_duration_ms": 606,
+    "total_archived": 190,
     "corpus_count": 47,
     "new_entries": 6,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "plato-apology-21d",
-    "quote": "What I do not know I do not think I know either.",
-    "author": "Socrates, in Plato",
-    "work": "Apology (trans. Fowler)",
-    "reference": "21d (c. 399 BCE)",
+    "id": "aristotle-metaphysics-982b",
+    "quote": "It is owing to their wonder that men both now begin and at first began to philosophize.",
+    "author": "Aristotle",
+    "work": "Metaphysics (trans. Ross)",
+    "reference": "Book I, 982b (c. 350 BCE)",
     "branch": "Epistemology",
-    "inquiry_prompt": "State something you are certain of. Now list what you would have to know in order to be entitled to that certainty."
+    "inquiry_prompt": "What is the last thing that genuinely puzzled you, before you reached for a quick answer?"
   },
   "entries": [
+    {
+      "id": "eb474ce9a733",
+      "title": "Nietzsche’s Life and Works",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/nietzsche-life-works/",
+      "published_at": "2026-12-24",
+      "read_time_min": 6,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Nietzsche",
+        "Morality"
+      ],
+      "takeaways": [
+        "Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundations of Christianity and traditional morality.",
+        "He was interested in the enhancement of individual and cultural health, and believed in life, creativity, power, and down-to-earth realities, rather than those situated in a world beyond."
+      ]
+    },
+    {
+      "id": "70653e8d5481",
+      "title": "Penny, here",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "published_at": "2026-12-23",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano"
+      ]
+    },
+    {
+      "id": "6e3a3f87fffe",
+      "title": "Understanding seasonal affective disorder",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+      "published_at": "2026-12-23",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "As the days shorten, about one per cent of people fall into depression.",
+        "A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche"
+      ]
+    },
+    {
+      "id": "db91849eff07",
+      "title": "The last heresy",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+      "published_at": "2026-12-23",
+      "read_time_min": 2,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness"
+      ],
+      "takeaways": [
+        "When my fiancé pulled away from the new puppy, I saw a red flag."
+      ]
+    },
+    {
+      "id": "4a05636a2943",
+      "title": "The Methods of Ethics: The Poem",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
+      "published_at": "2026-12-23",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Moral",
+        "Right"
+      ],
+      "takeaways": [
+        "First there’s not much psychology, No metaphysics, little history It is neither dogmatic nor practical: In the main the goal isn’t critical.",
+        "And I have put aside temporarily that need which we feel urgently of finding the right means to explain what we ought to do, so then what remains?",
+        "What remains is to begin an inquiry With moral premises of proper clarity And to arrive at conclusions rationally with precision, care, and certainty."
+      ]
+    },
+    {
+      "id": "93d84f90a363",
+      "title": "The Well-Rounded Grad Student (guest post)",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/",
+      "published_at": "2026-12-23",
+      "read_time_min": 6,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Mind",
+        "Good"
+      ],
+      "takeaways": [
+        "This is one reason that counting lines on a CV will rarely tell the full story of why he got the job and you didn’t.",
+        "Without some relief from outside interests, and some awareness that there are other possible good lives out there, you could be setting yourself up for a rough time.",
+        "But if all you’ve ever done is philosophy, in my experience you’re so much more likely to burn out along the way.) Other limits are financial."
+      ]
+    },
     {
       "id": "2265c46012bf",
       "title": "Civil Disobedience",
@@ -85,109 +193,6 @@
       ],
       "takeaways": [
         "As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other"
-      ]
-    },
-    {
-      "id": "acc563eb7413",
-      "title": "Alvin Plantinga (1932-2026)",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/",
-      "published_at": "2026-12-22",
-      "read_time_min": 2,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology"
-      ],
-      "takeaways": [
-        "Earlier, he was a professor for nearly 20 years at Calvin College, and before that, he spent five years at Wayne State University.",
-        "After retiring from Notre Dame, he returned to Calvin College, taking up the William Harry Jellema Chair in philosophy.",
-        "In a public Facebook post, Alvin Plantinga’s daughter, Jane Plantinga Pauw, shared an obituary for him."
-      ]
-    },
-    {
-      "id": "2d413d2792dd",
-      "title": "Two Philosophers In Inaugural Class of Humboldt Research Professors",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/",
-      "published_at": "2026-12-22",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mind"
-      ],
-      "takeaways": [
-        "The Alexander von Humboldt Foundation has established a new research award, the Humboldt Research Professorship, and announced its inaugural class of 24 professors.",
-        "Humboldt Research Professors receive funding over five years of €1.5 million (for theory-based research) or €3 million (for experimental research).",
-        "Among the new Humboldt Research Professors are two philosophers: Peter J."
-      ]
-    },
-    {
-      "id": "6f1cf62bfa8f",
-      "title": "Lost and found",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
-      "published_at": "2026-12-21",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar"
-      ]
-    },
-    {
-      "id": "284d6bc66fe0",
-      "title": "The hominin in the mirror",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-      "published_at": "2026-12-21",
-      "read_time_min": 2,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Good"
-      ],
-      "takeaways": [
-        "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’"
-      ]
-    },
-    {
-      "id": "3dfe44f18e30",
-      "title": "Afterimages",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-      "published_at": "2026-12-21",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives"
-      ]
-    },
-    {
-      "id": "4576d3403146",
-      "title": "Still attached",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "published_at": "2026-12-21",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "I’d long mistaken volatility for connection.",
-        "My late husband Ronz showed me a safer way to love"
       ]
     }
   ]

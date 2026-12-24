@@ -5,14 +5,62 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-23T04:08:58Z</updated>
+  <updated>2026-12-24T04:16:03Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:32</id>
-    <title>Edition 32: Socrates, in Plato</title>
+    <id>urn:aporia:edition:33</id>
+    <title>Edition 33: Aristotle</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-23T04:08:58Z</updated>
-    <summary type="text">“What I do not know I do not think I know either.” — Socrates, in Plato, Apology (trans. Fowler) (21d (c. 399 BCE)). Question: State something you are certain of. Now list what you would have to know in order to be entitled to that certainty.</summary>
+    <updated>2026-12-24T04:16:03Z</updated>
+    <summary type="text">“It is owing to their wonder that men both now begin and at first began to philosophize.” — Aristotle, Metaphysics (trans. Ross) (Book I, 982b (c. 350 BCE)). Question: What is the last thing that genuinely puzzled you, before you reached for a quick answer?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:eb474ce9a733</id>
+    <title>Nietzsche’s Life and Works</title>
+    <link href="https://plato.stanford.edu/entries/nietzsche-life-works/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundations of Christianity and traditional morality. He was interested in the enhancement of individual and cultural health, and believed in life, creativity, power, and down-to-earth realities, rather than those situated in a world beyond.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:70653e8d5481</id>
+    <title>Penny, here</title>
+    <link href="https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:6e3a3f87fffe</id>
+    <title>Understanding seasonal affective disorder</title>
+    <link href="https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:db91849eff07</id>
+    <title>The last heresy</title>
+    <link href="https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">When my fiancé pulled away from the new puppy, I saw a red flag.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:4a05636a2943</id>
+    <title>The Methods of Ethics: The Poem</title>
+    <link href="https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">First there’s not much psychology, No metaphysics, little history It is neither dogmatic nor practical: In the main the goal isn’t critical. And I have put aside temporarily that need which we feel urgently of finding the right means to explain what we ought to do, so then what remains? What remains is to begin an inquiry With moral premises of proper clarity And to arrive at conclusions rationally with precision, care, and certainty.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:93d84f90a363</id>
+    <title>The Well-Rounded Grad Student (guest post)</title>
+    <link href="https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">This is one reason that counting lines on a CV will rarely tell the full story of why he got the job and you didn’t. Without some relief from outside interests, and some awareness that there are other possible good lives out there, you could be setting yourself up for a rough time. But if all you’ve ever done is philosophy, in my experience you’re so much more likely to burn out along the way.) Other limits are financial.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:2265c46012bf</id>
@@ -45,53 +93,5 @@
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:acc563eb7413</id>
-    <title>Alvin Plantinga (1932-2026)</title>
-    <link href="https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">Earlier, he was a professor for nearly 20 years at Calvin College, and before that, he spent five years at Wayne State University. After retiring from Notre Dame, he returned to Calvin College, taking up the William Harry Jellema Chair in philosophy. In a public Facebook post, Alvin Plantinga’s daughter, Jane Plantinga Pauw, shared an obituary for him.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:2d413d2792dd</id>
-    <title>Two Philosophers In Inaugural Class of Humboldt Research Professors</title>
-    <link href="https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">The Alexander von Humboldt Foundation has established a new research award, the Humboldt Research Professorship, and announced its inaugural class of 24 professors. Humboldt Research Professors receive funding over five years of €1.5 million (for theory-based research) or €3 million (for experimental research). Among the new Humboldt Research Professors are two philosophers: Peter J.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:6f1cf62bfa8f</id>
-    <title>Lost and found</title>
-    <link href="https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp"/>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:284d6bc66fe0</id>
-    <title>The hominin in the mirror</title>
-    <link href="https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"/>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:3dfe44f18e30</id>
-    <title>Afterimages</title>
-    <link href="https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa"/>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:4576d3403146</id>
-    <title>Still attached</title>
-    <link href="https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in"/>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love</summary>
   </entry>
 </feed>
