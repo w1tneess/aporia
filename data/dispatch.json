@@ -1,25 +1,92 @@
 {
-  "edition": 33,
-  "updated_at_utc": "2026-12-24T04:16:03Z",
-  "next_update_utc": "2026-12-25T00:00:00Z",
+  "edition": 34,
+  "updated_at_utc": "2026-12-25T03:57:23Z",
+  "next_update_utc": "2026-12-26T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 606,
-    "total_archived": 190,
+    "fetch_duration_ms": 624,
+    "total_archived": 194,
     "corpus_count": 47,
-    "new_entries": 6,
+    "new_entries": 4,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "aristotle-metaphysics-982b",
-    "quote": "It is owing to their wonder that men both now begin and at first began to philosophize.",
-    "author": "Aristotle",
-    "work": "Metaphysics (trans. Ross)",
-    "reference": "Book I, 982b (c. 350 BCE)",
-    "branch": "Epistemology",
-    "inquiry_prompt": "What is the last thing that genuinely puzzled you, before you reached for a quick answer?"
+    "id": "descartes-meditations-ii",
+    "quote": "This proposition, I am, I exist, is necessarily true each time it is expressed by me, or conceived in my mind.",
+    "author": "René Descartes",
+    "work": "Meditations on First Philosophy (trans. Veitch)",
+    "reference": "Meditation II (1641)",
+    "branch": "Consciousness",
+    "inquiry_prompt": "Strip away every belief you could doubt. What, if anything, is left that you cannot doubt, and is it as much as Descartes claims?"
   },
   "entries": [
+    {
+      "id": "67df50033f2c",
+      "title": "Love",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/love/",
+      "published_at": "2026-12-25",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology"
+      ],
+      "takeaways": [
+        "New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology."
+      ]
+    },
+    {
+      "id": "8f0d6b91a452",
+      "title": "Gatorville",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+      "published_at": "2026-12-24",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert"
+      ]
+    },
+    {
+      "id": "e410f613e5cd",
+      "title": "What is a non-foolish risk?",
+      "source": "Aeon",
+      "source_slug": "aeon",
+      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "published_at": "2026-12-24",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism"
+      ],
+      "takeaways": [
+        "Everybody weighs up risks, whether trivial or life-changing.",
+        "Here’s a radically better way to understand what risk is"
+      ]
+    },
+    {
+      "id": "5f93362a6962",
+      "title": "What does it take to see the world with a skater’s eye?",
+      "source": "Psyche",
+      "source_slug": "psyche",
+      "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+      "published_at": "2026-12-24",
+      "read_time_min": 2,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Perception",
+        "Perception"
+      ],
+      "takeaways": [
+        "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk"
+      ]
+    },
     {
       "id": "eb474ce9a733",
       "title": "Nietzsche’s Life and Works",
@@ -126,73 +193,6 @@
         "This is one reason that counting lines on a CV will rarely tell the full story of why he got the job and you didn’t.",
         "Without some relief from outside interests, and some awareness that there are other possible good lives out there, you could be setting yourself up for a rough time.",
         "But if all you’ve ever done is philosophy, in my experience you’re so much more likely to burn out along the way.) Other limits are financial."
-      ]
-    },
-    {
-      "id": "2265c46012bf",
-      "title": "Civil Disobedience",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/civil-disobedience/",
-      "published_at": "2026-12-23",
-      "read_time_min": 6,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Moral",
-        "Justice"
-      ],
-      "takeaways": [
-        "But what, if anything, do these acts and countless others, which we refer to as civil disobedience, have in common?"
-      ]
-    },
-    {
-      "id": "342042e67af6",
-      "title": "Mapping our dynamic minds",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-      "published_at": "2026-12-22",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mind"
-      ],
-      "takeaways": [
-        "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible"
-      ]
-    },
-    {
-      "id": "9eb2fe216831",
-      "title": "Grinding is making you worse",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
-      "published_at": "2026-12-22",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche"
-      ]
-    },
-    {
-      "id": "92249cc23ccb",
-      "title": "There is a transformative power in learning how to pause",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
-      "published_at": "2026-12-22",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other"
       ]
     }
   ]

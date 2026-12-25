@@ -5,14 +5,46 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-24T04:16:03Z</updated>
+  <updated>2026-12-25T03:57:23Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:33</id>
-    <title>Edition 33: Aristotle</title>
+    <id>urn:aporia:edition:34</id>
+    <title>Edition 34: René Descartes</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-24T04:16:03Z</updated>
-    <summary type="text">“It is owing to their wonder that men both now begin and at first began to philosophize.” — Aristotle, Metaphysics (trans. Ross) (Book I, 982b (c. 350 BCE)). Question: What is the last thing that genuinely puzzled you, before you reached for a quick answer?</summary>
+    <updated>2026-12-25T03:57:23Z</updated>
+    <summary type="text">“This proposition, I am, I exist, is necessarily true each time it is expressed by me, or conceived in my mind.” — René Descartes, Meditations on First Philosophy (trans. Veitch) (Meditation II (1641)). Question: Strip away every belief you could doubt. What, if anything, is left that you cannot doubt, and is it as much as Descartes claims?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:67df50033f2c</id>
+    <title>Love</title>
+    <link href="https://plato.stanford.edu/entries/love/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:8f0d6b91a452</id>
+    <title>Gatorville</title>
+    <link href="https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:e410f613e5cd</id>
+    <title>What is a non-foolish risk?</title>
+    <link href="https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:5f93362a6962</id>
+    <title>What does it take to see the world with a skater’s eye?</title>
+    <link href="https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:eb474ce9a733</id>
@@ -61,37 +93,5 @@
     <updated>2026-12-23T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">This is one reason that counting lines on a CV will rarely tell the full story of why he got the job and you didn’t. Without some relief from outside interests, and some awareness that there are other possible good lives out there, you could be setting yourself up for a rough time. But if all you’ve ever done is philosophy, in my experience you’re so much more likely to burn out along the way.) Other limits are financial.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:2265c46012bf</id>
-    <title>Civil Disobedience</title>
-    <link href="https://plato.stanford.edu/entries/civil-disobedience/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">But what, if anything, do these acts and countless others, which we refer to as civil disobedience, have in common?</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:342042e67af6</id>
-    <title>Mapping our dynamic minds</title>
-    <link href="https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:9eb2fe216831</id>
-    <title>Grinding is making you worse</title>
-    <link href="https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:92249cc23ccb</id>
-    <title>There is a transformative power in learning how to pause</title>
-    <link href="https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other</summary>
   </entry>
 </feed>
