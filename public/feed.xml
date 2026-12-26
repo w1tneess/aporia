@@ -5,14 +5,14 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-25T03:57:23Z</updated>
+  <updated>2026-12-26T03:55:53Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:34</id>
-    <title>Edition 34: René Descartes</title>
+    <id>urn:aporia:edition:35</id>
+    <title>Edition 35: Immanuel Kant</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-25T03:57:23Z</updated>
-    <summary type="text">“This proposition, I am, I exist, is necessarily true each time it is expressed by me, or conceived in my mind.” — René Descartes, Meditations on First Philosophy (trans. Veitch) (Meditation II (1641)). Question: Strip away every belief you could doubt. What, if anything, is left that you cannot doubt, and is it as much as Descartes claims?</summary>
+    <updated>2026-12-26T03:55:53Z</updated>
+    <summary type="text">“Thoughts without content are void; intuitions without conceptions, blind.” — Immanuel Kant, Critique of Pure Reason (trans. Meiklejohn) (A51/B75 (1781)). Question: Are you currently in possession of a theory with no experience behind it, or an experience with no concept to make sense of it?</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:67df50033f2c</id>
