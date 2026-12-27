@@ -1,23 +1,23 @@
 {
-  "edition": 35,
-  "updated_at_utc": "2026-12-26T03:55:53Z",
-  "next_update_utc": "2026-12-27T00:00:00Z",
+  "edition": 36,
+  "updated_at_utc": "2026-12-27T03:36:19Z",
+  "next_update_utc": "2026-12-28T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 1160,
+    "fetch_duration_ms": 2434,
     "total_archived": 194,
     "corpus_count": 47,
     "new_entries": 0,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "kant-cpr-b75",
-    "quote": "Thoughts without content are void; intuitions without conceptions, blind.",
+    "id": "kant-groundwork-universal-law",
+    "quote": "Act only on that maxim whereby thou canst at the same time will that it should become a universal law.",
     "author": "Immanuel Kant",
-    "work": "Critique of Pure Reason (trans. Meiklejohn)",
-    "reference": "A51/B75 (1781)",
-    "branch": "Epistemology",
-    "inquiry_prompt": "Are you currently in possession of a theory with no experience behind it, or an experience with no concept to make sense of it?"
+    "work": "Groundwork of the Metaphysic of Morals (trans. Abbott)",
+    "reference": "Section II (1785)",
+    "branch": "Ethics",
+    "inquiry_prompt": "Take the rule behind your last small shortcut. Could you will everyone to follow it?"
   },
   "entries": [
     {
