@@ -1,23 +1,23 @@
 {
-  "edition": 36,
-  "updated_at_utc": "2026-12-27T03:36:19Z",
-  "next_update_utc": "2026-12-28T00:00:00Z",
+  "edition": 37,
+  "updated_at_utc": "2026-12-28T03:59:05Z",
+  "next_update_utc": "2026-12-29T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 2434,
+    "fetch_duration_ms": 478,
     "total_archived": 194,
     "corpus_count": 47,
     "new_entries": 0,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "kant-groundwork-universal-law",
-    "quote": "Act only on that maxim whereby thou canst at the same time will that it should become a universal law.",
-    "author": "Immanuel Kant",
-    "work": "Groundwork of the Metaphysic of Morals (trans. Abbott)",
-    "reference": "Section II (1785)",
-    "branch": "Ethics",
-    "inquiry_prompt": "Take the rule behind your last small shortcut. Could you will everyone to follow it?"
+    "id": "hume-treatise-1.4.6",
+    "quote": "I never can catch myself at any time without a perception, and never can observe any thing but the perception.",
+    "author": "David Hume",
+    "work": "A Treatise of Human Nature",
+    "reference": "Book I, Part IV, §6 (1739)",
+    "branch": "Consciousness",
+    "inquiry_prompt": "Look for the 'you' that has your experiences. Do you find anything other than the experiences themselves?"
   },
   "entries": [
     {
