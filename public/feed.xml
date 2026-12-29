@@ -5,14 +5,38 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-28T03:59:05Z</updated>
+  <updated>2026-12-29T05:22:29Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:37</id>
-    <title>Edition 37: David Hume</title>
+    <id>urn:aporia:edition:38</id>
+    <title>Edition 38: David Hume</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-28T03:59:05Z</updated>
-    <summary type="text">“I never can catch myself at any time without a perception, and never can observe any thing but the perception.” — David Hume, A Treatise of Human Nature (Book I, Part IV, §6 (1739)). Question: Look for the 'you' that has your experiences. Do you find anything other than the experiences themselves?</summary>
+    <updated>2026-12-29T05:22:29Z</updated>
+    <summary type="text">“Reason is, and ought only to be the slave of the passions.” — David Hume, A Treatise of Human Nature (Book II, Part III, §3 (1739)). Question: Recall a decision you called rational. What desire was it quietly serving?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:f4f437e0581f</id>
+    <title>Moral Sentimentalism</title>
+    <link href="https://plato.stanford.edu/entries/moral-sentimentalism/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">For moral sentimentalists, our emotions and desires play a leading role in the anatomy of morality.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:f476d5935b50</id>
+    <title>Ancient Skepticism</title>
+    <link href="https://plato.stanford.edu/entries/skepticism-ancient/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">Not all ancient philosophers whom in retrospect we call &quot;skeptics&quot; refer to themselves as such. Ancient skepticism is as much concerned with belief as with knowledge. As long as knowledge has not been attained, the skeptics aim not to affirm anything.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:31e84ecc5ced</id>
+    <title>Struggling Students Without Diagnoses</title>
+    <link href="https://dailynous.com/2026/12/28/struggling-students-without-diagnoses/"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Consciousness"/>
+    <summary type="text">That’s a concern Justin Garson , professor of philosophy at Hunter College, raises in a recent interview at Biopolitical Philosophy . Garson, the author of Madness: A Philosophical Exploration (Oxford 2022), takes seriously the “functional signal” approach to some mental health issues, such as depression. What has been shocking to me is that I have seen surprisingly little sympathy among faculty members for these students.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:67df50033f2c</id>
@@ -69,29 +93,5 @@
     <updated>2026-12-23T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:db91849eff07</id>
-    <title>The last heresy</title>
-    <link href="https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">When my fiancé pulled away from the new puppy, I saw a red flag.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:4a05636a2943</id>
-    <title>The Methods of Ethics: The Poem</title>
-    <link href="https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">First there’s not much psychology, No metaphysics, little history It is neither dogmatic nor practical: In the main the goal isn’t critical. And I have put aside temporarily that need which we feel urgently of finding the right means to explain what we ought to do, so then what remains? What remains is to begin an inquiry With moral premises of proper clarity And to arrive at conclusions rationally with precision, care, and certainty.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:93d84f90a363</id>
-    <title>The Well-Rounded Grad Student (guest post)</title>
-    <link href="https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">This is one reason that counting lines on a CV will rarely tell the full story of why he got the job and you didn’t. Without some relief from outside interests, and some awareness that there are other possible good lives out there, you could be setting yourself up for a rough time. But if all you’ve ever done is philosophy, in my experience you’re so much more likely to burn out along the way.) Other limits are financial.</summary>
   </entry>
 </feed>

@@ -1,25 +1,83 @@
 {
-  "edition": 37,
-  "updated_at_utc": "2026-12-28T03:59:05Z",
-  "next_update_utc": "2026-12-29T00:00:00Z",
+  "edition": 38,
+  "updated_at_utc": "2026-12-29T05:22:29Z",
+  "next_update_utc": "2026-12-30T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 478,
-    "total_archived": 194,
+    "fetch_duration_ms": 661,
+    "total_archived": 197,
     "corpus_count": 47,
-    "new_entries": 0,
+    "new_entries": 3,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "hume-treatise-1.4.6",
-    "quote": "I never can catch myself at any time without a perception, and never can observe any thing but the perception.",
+    "id": "hume-treatise-2.3.3",
+    "quote": "Reason is, and ought only to be the slave of the passions.",
     "author": "David Hume",
     "work": "A Treatise of Human Nature",
-    "reference": "Book I, Part IV, §6 (1739)",
-    "branch": "Consciousness",
-    "inquiry_prompt": "Look for the 'you' that has your experiences. Do you find anything other than the experiences themselves?"
+    "reference": "Book II, Part III, §3 (1739)",
+    "branch": "Ethics",
+    "inquiry_prompt": "Recall a decision you called rational. What desire was it quietly serving?"
   },
   "entries": [
+    {
+      "id": "f4f437e0581f",
+      "title": "Moral Sentimentalism",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/moral-sentimentalism/",
+      "published_at": "2026-12-29",
+      "read_time_min": 6,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Morality",
+        "Moral"
+      ],
+      "takeaways": [
+        "For moral sentimentalists, our emotions and desires play a leading role in the anatomy of morality."
+      ]
+    },
+    {
+      "id": "f476d5935b50",
+      "title": "Ancient Skepticism",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/skepticism-ancient/",
+      "published_at": "2026-12-29",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Skepticism",
+        "Knowledge"
+      ],
+      "takeaways": [
+        "Not all ancient philosophers whom in retrospect we call \"skeptics\" refer to themselves as such.",
+        "Ancient skepticism is as much concerned with belief as with knowledge.",
+        "As long as knowledge has not been attained, the skeptics aim not to affirm anything."
+      ]
+    },
+    {
+      "id": "31e84ecc5ced",
+      "title": "Struggling Students Without Diagnoses",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/28/struggling-students-without-diagnoses/",
+      "published_at": "2026-12-28",
+      "read_time_min": 3,
+      "branch": "Consciousness",
+      "tags": [
+        "Consciousness",
+        "Mental",
+        "Experience"
+      ],
+      "takeaways": [
+        "That’s a concern Justin Garson , professor of philosophy at Hunter College, raises in a recent interview at Biopolitical Philosophy .",
+        "Garson, the author of Madness: A Philosophical Exploration (Oxford 2022), takes seriously the “functional signal” approach to some mental health issues, such as depression.",
+        "What has been shocking to me is that I have seen surprisingly little sympathy among faculty members for these students."
+      ]
+    },
     {
       "id": "67df50033f2c",
       "title": "Love",
@@ -137,62 +195,6 @@
       "takeaways": [
         "As the days shorten, about one per cent of people fall into depression.",
         "A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche"
-      ]
-    },
-    {
-      "id": "db91849eff07",
-      "title": "The last heresy",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
-      "published_at": "2026-12-23",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "When my fiancé pulled away from the new puppy, I saw a red flag."
-      ]
-    },
-    {
-      "id": "4a05636a2943",
-      "title": "The Methods of Ethics: The Poem",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
-      "published_at": "2026-12-23",
-      "read_time_min": 2,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Moral",
-        "Right"
-      ],
-      "takeaways": [
-        "First there’s not much psychology, No metaphysics, little history It is neither dogmatic nor practical: In the main the goal isn’t critical.",
-        "And I have put aside temporarily that need which we feel urgently of finding the right means to explain what we ought to do, so then what remains?",
-        "What remains is to begin an inquiry With moral premises of proper clarity And to arrive at conclusions rationally with precision, care, and certainty."
-      ]
-    },
-    {
-      "id": "93d84f90a363",
-      "title": "The Well-Rounded Grad Student (guest post)",
-      "source": "Daily Nous",
-      "source_slug": "dailynous",
-      "url": "https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/",
-      "published_at": "2026-12-23",
-      "read_time_min": 6,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness",
-        "Mind",
-        "Good"
-      ],
-      "takeaways": [
-        "This is one reason that counting lines on a CV will rarely tell the full story of why he got the job and you didn’t.",
-        "Without some relief from outside interests, and some awareness that there are other possible good lives out there, you could be setting yourself up for a rough time.",
-        "But if all you’ve ever done is philosophy, in my experience you’re so much more likely to burn out along the way.) Other limits are financial."
       ]
     }
   ]
