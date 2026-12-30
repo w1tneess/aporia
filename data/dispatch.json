@@ -1,25 +1,110 @@
 {
-  "edition": 38,
-  "updated_at_utc": "2026-12-29T05:22:29Z",
-  "next_update_utc": "2026-12-30T00:00:00Z",
+  "edition": 39,
+  "updated_at_utc": "2026-12-30T04:17:44Z",
+  "next_update_utc": "2026-12-31T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 661,
-    "total_archived": 197,
+    "fetch_duration_ms": 633,
+    "total_archived": 202,
     "corpus_count": 47,
-    "new_entries": 3,
+    "new_entries": 5,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "hume-treatise-2.3.3",
-    "quote": "Reason is, and ought only to be the slave of the passions.",
-    "author": "David Hume",
-    "work": "A Treatise of Human Nature",
-    "reference": "Book II, Part III, §3 (1739)",
-    "branch": "Ethics",
-    "inquiry_prompt": "Recall a decision you called rational. What desire was it quietly serving?"
+    "id": "nietzsche-bge-146",
+    "quote": "He who fights with monsters should be careful lest he thereby become a monster. And if thou gaze long into an abyss, the abyss will also gaze into thee.",
+    "author": "Friedrich Nietzsche",
+    "work": "Beyond Good and Evil (trans. Zimmern)",
+    "reference": "§146 (1886)",
+    "branch": "Existentialism",
+    "inquiry_prompt": "What are you fighting at the moment, and what trait of it have you started to adopt?"
   },
   "entries": [
+    {
+      "id": "202993058ce4",
+      "title": "Cusanus, Nicolaus [Nicolas of Cusa]",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "source_slug": "sep",
+      "url": "https://plato.stanford.edu/entries/cusanus/",
+      "published_at": "2026-12-30",
+      "read_time_min": 6,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology"
+      ],
+      "takeaways": [
+        "Arguably the most important German thinker of fifteenth century, Nicholas of Cusa (1401 - 1464) developed an original theoretical framework that synthesized philosophy, mathematics, physical sciences, and theology.",
+        "Positioned at a pivotal juncture in European intellectual history between the Late Middle Ages and the early Modernity he played a substantial role not only as a philosopher, but also as a cardinal and advocate for ecclesiastical reform."
+      ]
+    },
+    {
+      "id": "9c282548e745",
+      "title": "Philosophy Summer Programs 2027",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-2027/",
+      "published_at": "2026-12-29",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics"
+      ],
+      "takeaways": [
+        "Are you putting on a philosophy summer program, philosophy summer school, or philosophy camp in 2027?",
+        "Listing your summer programs here at Daily Nous increases the chances that more people (including potential applicants) learn about them."
+      ]
+    },
+    {
+      "id": "b92476a6a939",
+      "title": "Philosophy Summer Programs for Graduate Students / PhDs – 2027",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-for-graduate-students-phds-2027/",
+      "published_at": "2026-12-29",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics"
+      ],
+      "takeaways": [
+        "Please use the comments section on this post to share information about Summer 2027 Programs in Philosophy for graduate students and/or PhDs in philosophy ."
+      ]
+    },
+    {
+      "id": "816d935f7ead",
+      "title": "Philosophy Summer Programs for College Students – 2027",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-for-college-students-2027/",
+      "published_at": "2026-12-29",
+      "read_time_min": 2,
+      "branch": "Epistemology",
+      "tags": [
+        "Epistemology",
+        "Reason"
+      ],
+      "takeaways": [
+        "Please use the comments section on this post to share information about Summer 2026 Programs in Philosophy for college students .",
+        "And they sometimes think an argument generates a worrisome dilemma because they find none of the available options for addressing it acceptable.",
+        "What might account for the difference and how might we use what accounts for it to guide our judgments in particular cases?"
+      ]
+    },
+    {
+      "id": "039cf6f79ae7",
+      "title": "Philosophy Summer Programs for High School Students – 2027",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-for-high-school-students-2027/",
+      "published_at": "2026-12-29",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics"
+      ],
+      "takeaways": [
+        "Please use the comments section on this post to share information about Summer 2027 Programs in Philosophy for high school students ."
+      ]
+    },
     {
       "id": "f4f437e0581f",
       "title": "Moral Sentimentalism",
@@ -108,93 +193,6 @@
       ],
       "takeaways": [
         "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert"
-      ]
-    },
-    {
-      "id": "e410f613e5cd",
-      "title": "What is a non-foolish risk?",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
-      "published_at": "2026-12-24",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "Everybody weighs up risks, whether trivial or life-changing.",
-        "Here’s a radically better way to understand what risk is"
-      ]
-    },
-    {
-      "id": "5f93362a6962",
-      "title": "What does it take to see the world with a skater’s eye?",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
-      "published_at": "2026-12-24",
-      "read_time_min": 2,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology",
-        "Perception",
-        "Perception"
-      ],
-      "takeaways": [
-        "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk"
-      ]
-    },
-    {
-      "id": "eb474ce9a733",
-      "title": "Nietzsche’s Life and Works",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/nietzsche-life-works/",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "branch": "Ethics",
-      "tags": [
-        "Ethics",
-        "Nietzsche",
-        "Morality"
-      ],
-      "takeaways": [
-        "Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundations of Christianity and traditional morality.",
-        "He was interested in the enhancement of individual and cultural health, and believed in life, creativity, power, and down-to-earth realities, rather than those situated in a world beyond."
-      ]
-    },
-    {
-      "id": "70653e8d5481",
-      "title": "Penny, here",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
-      "published_at": "2026-12-23",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano"
-      ]
-    },
-    {
-      "id": "6e3a3f87fffe",
-      "title": "Understanding seasonal affective disorder",
-      "source": "Psyche",
-      "source_slug": "psyche",
-      "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
-      "published_at": "2026-12-23",
-      "read_time_min": 2,
-      "branch": "Consciousness",
-      "tags": [
-        "Consciousness"
-      ],
-      "takeaways": [
-        "As the days shorten, about one per cent of people fall into depression.",
-        "A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche"
       ]
     }
   ]

@@ -5,14 +5,54 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-29T05:22:29Z</updated>
+  <updated>2026-12-30T04:17:44Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:38</id>
-    <title>Edition 38: David Hume</title>
+    <id>urn:aporia:edition:39</id>
+    <title>Edition 39: Friedrich Nietzsche</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-29T05:22:29Z</updated>
-    <summary type="text">“Reason is, and ought only to be the slave of the passions.” — David Hume, A Treatise of Human Nature (Book II, Part III, §3 (1739)). Question: Recall a decision you called rational. What desire was it quietly serving?</summary>
+    <updated>2026-12-30T04:17:44Z</updated>
+    <summary type="text">“He who fights with monsters should be careful lest he thereby become a monster. And if thou gaze long into an abyss, the abyss will also gaze into thee.” — Friedrich Nietzsche, Beyond Good and Evil (trans. Zimmern) (§146 (1886)). Question: What are you fighting at the moment, and what trait of it have you started to adopt?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:202993058ce4</id>
+    <title>Cusanus, Nicolaus [Nicolas of Cusa]</title>
+    <link href="https://plato.stanford.edu/entries/cusanus/"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">Arguably the most important German thinker of fifteenth century, Nicholas of Cusa (1401 - 1464) developed an original theoretical framework that synthesized philosophy, mathematics, physical sciences, and theology. Positioned at a pivotal juncture in European intellectual history between the Late Middle Ages and the early Modernity he played a substantial role not only as a philosopher, but also as a cardinal and advocate for ecclesiastical reform.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:9c282548e745</id>
+    <title>Philosophy Summer Programs 2027</title>
+    <link href="https://dailynous.com/2026/12/29/philosophy-summer-programs-2027/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Are you putting on a philosophy summer program, philosophy summer school, or philosophy camp in 2027? Listing your summer programs here at Daily Nous increases the chances that more people (including potential applicants) learn about them.</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:b92476a6a939</id>
+    <title>Philosophy Summer Programs for Graduate Students / PhDs – 2027</title>
+    <link href="https://dailynous.com/2026/12/29/philosophy-summer-programs-for-graduate-students-phds-2027/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Please use the comments section on this post to share information about Summer 2027 Programs in Philosophy for graduate students and/or PhDs in philosophy .</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:816d935f7ead</id>
+    <title>Philosophy Summer Programs for College Students – 2027</title>
+    <link href="https://dailynous.com/2026/12/29/philosophy-summer-programs-for-college-students-2027/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="Epistemology"/>
+    <summary type="text">Please use the comments section on this post to share information about Summer 2026 Programs in Philosophy for college students . And they sometimes think an argument generates a worrisome dilemma because they find none of the available options for addressing it acceptable. What might account for the difference and how might we use what accounts for it to guide our judgments in particular cases?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:039cf6f79ae7</id>
+    <title>Philosophy Summer Programs for High School Students – 2027</title>
+    <link href="https://dailynous.com/2026/12/29/philosophy-summer-programs-for-high-school-students-2027/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="Ethics"/>
+    <summary type="text">Please use the comments section on this post to share information about Summer 2027 Programs in Philosophy for high school students .</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:f4f437e0581f</id>
@@ -53,45 +93,5 @@
     <updated>2026-12-24T00:00:00Z</updated>
     <category term="Existentialism"/>
     <summary type="text">As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:e410f613e5cd</id>
-    <title>What is a non-foolish risk?</title>
-    <link href="https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"/>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:5f93362a6962</id>
-    <title>What does it take to see the world with a skater’s eye?</title>
-    <link href="https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye"/>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:eb474ce9a733</id>
-    <title>Nietzsche’s Life and Works</title>
-    <link href="https://plato.stanford.edu/entries/nietzsche-life-works/"/>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <category term="Ethics"/>
-    <summary type="text">Friedrich Nietzsche (1844 - 1900) was a German philosopher of the late 19th century who challenged the foundations of Christianity and traditional morality. He was interested in the enhancement of individual and cultural health, and believed in life, creativity, power, and down-to-earth realities, rather than those situated in a world beyond.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:70653e8d5481</id>
-    <title>Penny, here</title>
-    <link href="https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <category term="Existentialism"/>
-    <summary type="text">On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:6e3a3f87fffe</id>
-    <title>Understanding seasonal affective disorder</title>
-    <link href="https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <category term="Consciousness"/>
-    <summary type="text">As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche</summary>
   </entry>
 </feed>
