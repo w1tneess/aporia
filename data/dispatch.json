@@ -1,25 +1,44 @@
 {
-  "edition": 39,
-  "updated_at_utc": "2026-12-30T04:17:44Z",
-  "next_update_utc": "2026-12-31T00:00:00Z",
+  "edition": 40,
+  "updated_at_utc": "2026-12-31T04:28:39Z",
+  "next_update_utc": "2027-01-01T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 633,
-    "total_archived": 202,
+    "fetch_duration_ms": 575,
+    "total_archived": 203,
     "corpus_count": 47,
-    "new_entries": 5,
+    "new_entries": 1,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "nietzsche-bge-146",
-    "quote": "He who fights with monsters should be careful lest he thereby become a monster. And if thou gaze long into an abyss, the abyss will also gaze into thee.",
-    "author": "Friedrich Nietzsche",
-    "work": "Beyond Good and Evil (trans. Zimmern)",
-    "reference": "§146 (1886)",
+    "id": "kierkegaard-journals-1843",
+    "quote": "Life can only be understood backwards; but it must be lived forwards.",
+    "author": "Søren Kierkegaard",
+    "work": "Journals (trans. Dru)",
+    "reference": "1843 entry",
     "branch": "Existentialism",
-    "inquiry_prompt": "What are you fighting at the moment, and what trait of it have you started to adopt?"
+    "inquiry_prompt": "What decision awaits you that no amount of retrospective clarity could make for you in advance?"
   },
   "entries": [
+    {
+      "id": "cc7a7a92ad13",
+      "title": "Philosophers Against Malaria 2026: Competition Results",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/30/philosophers-against-malaria-2026-competition-results/",
+      "published_at": "2026-12-30",
+      "read_time_min": 2,
+      "branch": "Ethics",
+      "tags": [
+        "Ethics",
+        "Moral"
+      ],
+      "takeaways": [
+        "The fundraising competition among philosophy departments to raise funds to fight malaria, launched at the start of this month, has come to an end.",
+        "Malte Hendrickx (Tufts), who organizes the annual competition, says that this year it raised a total of $27,916.22, more than any previous year.",
+        "Finishing out the top ten, in order, were: Purdue, Miami, Oxford, Toronto, Singapore, Brandeis, and Pittsburgh."
+      ]
+    },
     {
       "id": "202993058ce4",
       "title": "Cusanus, Nicolaus [Nicolas of Cusa]",
@@ -177,22 +196,6 @@
       ],
       "takeaways": [
         "New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology."
-      ]
-    },
-    {
-      "id": "8f0d6b91a452",
-      "title": "Gatorville",
-      "source": "Aeon",
-      "source_slug": "aeon",
-      "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
-      "published_at": "2026-12-24",
-      "read_time_min": 2,
-      "branch": "Existentialism",
-      "tags": [
-        "Existentialism"
-      ],
-      "takeaways": [
-        "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert"
       ]
     }
   ]
