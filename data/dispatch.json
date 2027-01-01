@@ -1,25 +1,45 @@
 {
-  "edition": 40,
-  "updated_at_utc": "2026-12-31T04:28:39Z",
-  "next_update_utc": "2027-01-01T00:00:00Z",
+  "edition": 41,
+  "updated_at_utc": "2027-01-01T04:44:47Z",
+  "next_update_utc": "2027-01-02T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 575,
-    "total_archived": 203,
+    "fetch_duration_ms": 530,
+    "total_archived": 204,
     "corpus_count": 47,
     "new_entries": 1,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "kierkegaard-journals-1843",
-    "quote": "Life can only be understood backwards; but it must be lived forwards.",
-    "author": "Søren Kierkegaard",
-    "work": "Journals (trans. Dru)",
-    "reference": "1843 entry",
+    "id": "pascal-pensees-139",
+    "quote": "All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.",
+    "author": "Blaise Pascal",
+    "work": "Pensées (trans. Trotter)",
+    "reference": "No. 139 (1670)",
     "branch": "Existentialism",
-    "inquiry_prompt": "What decision awaits you that no amount of retrospective clarity could make for you in advance?"
+    "inquiry_prompt": "Sit alone, phone out of reach, for ten minutes. What did you reach for first, and what was it protecting you from?"
   },
   "entries": [
+    {
+      "id": "2b1c77418cc0",
+      "title": "Philosophers Comment on the US Attack on Cuba",
+      "source": "Daily Nous",
+      "source_slug": "dailynous",
+      "url": "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/",
+      "published_at": "2026-12-31",
+      "read_time_min": 2,
+      "branch": "Existentialism",
+      "tags": [
+        "Existentialism",
+        "Absurd",
+        "Moral"
+      ],
+      "takeaways": [
+        "Over at Philosophy Goes to War, Graham Parsons (Vassar) is hosting a series of posts by philosophers on the US attack on Cuba.",
+        "Walzer: The Cuban regime is repressive; the US did not create the repression but our actions over the years have reinforced it.",
+        "Indeed, if we ask which country, before the attack, posed an imminent threat to the other, the question answers itself."
+      ]
+    },
     {
       "id": "cc7a7a92ad13",
       "title": "Philosophers Against Malaria 2026: Competition Results",
@@ -180,22 +200,6 @@
         "That’s a concern Justin Garson , professor of philosophy at Hunter College, raises in a recent interview at Biopolitical Philosophy .",
         "Garson, the author of Madness: A Philosophical Exploration (Oxford 2022), takes seriously the “functional signal” approach to some mental health issues, such as depression.",
         "What has been shocking to me is that I have seen surprisingly little sympathy among faculty members for these students."
-      ]
-    },
-    {
-      "id": "67df50033f2c",
-      "title": "Love",
-      "source": "Stanford Encyclopedia of Philosophy",
-      "source_slug": "sep",
-      "url": "https://plato.stanford.edu/entries/love/",
-      "published_at": "2026-12-25",
-      "read_time_min": 6,
-      "branch": "Epistemology",
-      "tags": [
-        "Epistemology"
-      ],
-      "takeaways": [
-        "New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology."
       ]
     }
   ]

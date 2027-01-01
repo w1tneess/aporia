@@ -5,14 +5,22 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2026-12-31T04:28:39Z</updated>
+  <updated>2027-01-01T04:44:47Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:40</id>
-    <title>Edition 40: Søren Kierkegaard</title>
+    <id>urn:aporia:edition:41</id>
+    <title>Edition 41: Blaise Pascal</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2026-12-31T04:28:39Z</updated>
-    <summary type="text">“Life can only be understood backwards; but it must be lived forwards.” — Søren Kierkegaard, Journals (trans. Dru) (1843 entry). Question: What decision awaits you that no amount of retrospective clarity could make for you in advance?</summary>
+    <updated>2027-01-01T04:44:47Z</updated>
+    <summary type="text">“All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.” — Blaise Pascal, Pensées (trans. Trotter) (No. 139 (1670)). Question: Sit alone, phone out of reach, for ten minutes. What did you reach for first, and what was it protecting you from?</summary>
+  </entry>
+  <entry>
+    <id>urn:aporia:entry:2b1c77418cc0</id>
+    <title>Philosophers Comment on the US Attack on Cuba</title>
+    <link href="https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/"/>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <category term="Existentialism"/>
+    <summary type="text">Over at Philosophy Goes to War, Graham Parsons (Vassar) is hosting a series of posts by philosophers on the US attack on Cuba. Walzer: The Cuban regime is repressive; the US did not create the repression but our actions over the years have reinforced it. Indeed, if we ask which country, before the attack, posed an imminent threat to the other, the question answers itself.</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:cc7a7a92ad13</id>
@@ -85,13 +93,5 @@
     <updated>2026-12-28T00:00:00Z</updated>
     <category term="Consciousness"/>
     <summary type="text">That’s a concern Justin Garson , professor of philosophy at Hunter College, raises in a recent interview at Biopolitical Philosophy . Garson, the author of Madness: A Philosophical Exploration (Oxford 2022), takes seriously the “functional signal” approach to some mental health issues, such as depression. What has been shocking to me is that I have seen surprisingly little sympathy among faculty members for these students.</summary>
-  </entry>
-  <entry>
-    <id>urn:aporia:entry:67df50033f2c</id>
-    <title>Love</title>
-    <link href="https://plato.stanford.edu/entries/love/"/>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <category term="Epistemology"/>
-    <summary type="text">New Stanford Encyclopedia of Philosophy piece; open the source for the full argument on epistemology.</summary>
   </entry>
 </feed>
