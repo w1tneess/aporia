@@ -5,14 +5,14 @@
   <subtitle>A self-updating philosophical dispatch.</subtitle>
   <link rel="alternate" href="https://github.com/w1tneess/aporia/"/>
   <link rel="self" href="https://github.com/w1tneess/aporia/feed.xml"/>
-  <updated>2027-01-01T04:44:47Z</updated>
+  <updated>2027-01-02T04:11:50Z</updated>
   <author><name>Aporia</name></author>
   <entry>
-    <id>urn:aporia:edition:41</id>
-    <title>Edition 41: Blaise Pascal</title>
+    <id>urn:aporia:edition:42</id>
+    <title>Edition 42: Seneca</title>
     <link href="https://github.com/w1tneess/aporia/"/>
-    <updated>2027-01-01T04:44:47Z</updated>
-    <summary type="text">“All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.” — Blaise Pascal, Pensées (trans. Trotter) (No. 139 (1670)). Question: Sit alone, phone out of reach, for ten minutes. What did you reach for first, and what was it protecting you from?</summary>
+    <updated>2027-01-02T04:11:50Z</updated>
+    <summary type="text">“We suffer more often in imagination than in reality.” — Seneca, Letters to Lucilius (trans. Gummere) (Letter 13 (c. 65 CE)). Question: Which of today's dreads exists only in your forecast, and what is the actual, present evidence for it?</summary>
   </entry>
   <entry>
     <id>urn:aporia:entry:2b1c77418cc0</id>

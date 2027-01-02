@@ -1,23 +1,23 @@
 {
-  "edition": 41,
-  "updated_at_utc": "2027-01-01T04:44:47Z",
-  "next_update_utc": "2027-01-02T00:00:00Z",
+  "edition": 42,
+  "updated_at_utc": "2027-01-02T04:11:50Z",
+  "next_update_utc": "2027-01-03T00:00:00Z",
   "pipeline_stats": {
     "sources_checked": 5,
-    "fetch_duration_ms": 530,
+    "fetch_duration_ms": 651,
     "total_archived": 204,
     "corpus_count": 47,
-    "new_entries": 1,
+    "new_entries": 0,
     "sources_failed": 0
   },
   "primary_passage": {
-    "id": "pascal-pensees-139",
-    "quote": "All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.",
-    "author": "Blaise Pascal",
-    "work": "Pensées (trans. Trotter)",
-    "reference": "No. 139 (1670)",
-    "branch": "Existentialism",
-    "inquiry_prompt": "Sit alone, phone out of reach, for ten minutes. What did you reach for first, and what was it protecting you from?"
+    "id": "seneca-letters-13",
+    "quote": "We suffer more often in imagination than in reality.",
+    "author": "Seneca",
+    "work": "Letters to Lucilius (trans. Gummere)",
+    "reference": "Letter 13 (c. 65 CE)",
+    "branch": "Ethics",
+    "inquiry_prompt": "Which of today's dreads exists only in your forecast, and what is the actual, present evidence for it?"
   },
   "entries": [
     {
